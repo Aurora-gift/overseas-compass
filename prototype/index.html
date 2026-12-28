@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>出海罗盘 v4 · 公开信号驱动的中资出海信息平台</title>
+<script>try{var t=localStorage.getItem('compass-theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="vendor/vis-timeline-graph2d.min.css">
+<style>
+/* ===== v4 Apple-style design language (inspired by Apple HIG; no Apple assets/fonts/symbols used) ===== */
+:root{
+ --bg:#f5f5f7;--bg2:#ffffff;--card:#ffffff;--card2:#fbfbfd;
+ --ink:#1d1d1f;--mut:#6e6e73;--mut2:#86868b;--line:rgba(0,0,0,.08);--line2:rgba(0,0,0,.12);
+ --blue:#0071e3;--blue2:#0077ed;--teal:#30b0c7;--green:#34c759;--orange:#ff9500;--red:#ff3b30;--indigo:#5856d6;--gold:#ff9500;--amber:#ff9500;--navy:#1d1d1f;
+ --glass:rgba(251,251,253,.72);--glass-line:rgba(0,0,0,.08);
+ --seg-bg:rgba(120,120,128,.12);--seg-on:#ffffff;
+ --tag-bg:rgba(0,113,227,.1);--tag-stage:rgba(52,199,89,.14);--tag-stage-ink:#248a3d;--tag-risk:rgba(255,149,0,.16);--tag-risk-ink:#b25e09;
+ --shadow:0 4px 24px rgba(0,0,0,.06);--shadow-lg:0 12px 40px rgba(0,0,0,.10);
+ --radius:18px;--radius-lg:22px;
+ color-scheme:light;
+}
+html[data-theme="dark"]{
+ --bg:#000000;--bg2:#1c1c1e;--card:#1c1c1e;--card2:#2c2c2e;
+ --ink:#f5f5f7;--mut:#a1a1a6;--mut2:#86868b;--line:rgba(255,255,255,.1);--line2:rgba(255,255,255,.16);
+ --blue:#2997ff;--blue2:#2997ff;--teal:#40c8e0;--green:#30d158;--orange:#ff9f0a;--red:#ff453a;--indigo:#5e5ce6;--gold:#ff9f0a;--amber:#ff9f0a;--navy:#f5f5f7;
+ --glass:rgba(22,22,23,.72);--glass-line:rgba(255,255,255,.12);
+ --seg-bg:rgba(120,120,128,.24);--seg-on:#636366;
+ --tag-bg:rgba(41,151,255,.18);--tag-stage:rgba(48,209,88,.18);--tag-stage-ink:#30d158;--tag-risk:rgba(255,159,10,.2);--tag-risk-ink:#ffb340;
+ --shadow:0 4px 24px rgba(0,0,0,.4);--shadow-lg:0 12px 40px rgba(0,0,0,.55);
+ color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Helvetica Neue","Microsoft YaHei",sans-serif;
+ -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;letter-spacing:-.01em;
+ transition:background .35s ease,color .35s ease}
+::selection{background:rgba(0,113,227,.25)}
+/* hero */
+header{max-width:1200px;margin:0 auto;padding:64px 24px 8px;position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+header h1{margin:0;font-size:clamp(40px,6vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+header h1 .grad{background:linear-gradient(92deg,var(--blue),var(--teal) 55%,var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p.lede{margin:16px 0 0;font-size:clamp(17px,2.4vw,21px);line-height:1.45;color:var(--mut);max-width:820px;font-weight:400}
+.themebtn{position:absolute;top:56px;right:24px;display:inline-flex;align-items:center;gap:7px;
+ border:1px solid var(--line2);background:var(--glass);color:var(--ink);border-radius:980px;
+ padding:8px 16px;font-size:13px;font-weight:500;cursor:pointer;font-family:inherit;
+ backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);
+ transition:transform .15s ease,background .25s ease}
+.themebtn:hover{transform:scale(1.04)}.themebtn:active{transform:scale(.96)}
+.themebtn svg{width:15px;height:15px}
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:36px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;box-shadow:var(--shadow);
+ transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease,background .35s ease}
+.kpi:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.kpi b{font-size:40px;font-weight:700;letter-spacing:-.03em;display:block;line-height:1;font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:var(--mut);display:block;margin-top:8px;font-weight:500}
+/* freshness pills */
+.fresh{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;font-size:12px;color:var(--mut)}
+.fresh span{background:var(--card);border:1px solid var(--line);border-radius:980px;padding:6px 13px}
+.fresh .bad{background:rgba(255,59,48,.14);color:var(--red);border-color:transparent;font-weight:600}
+/* segmented nav (frosted glass, sticky) */
+nav{position:sticky;top:12px;z-index:50;max-width:1200px;margin:26px auto 0;padding:0 24px}
+nav .seg{display:flex;gap:2px;background:var(--glass);border:1px solid var(--glass-line);border-radius:980px;padding:4px;
+ overflow-x:auto;scrollbar-width:none;box-shadow:var(--shadow);
+ backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%)}
+nav .seg::-webkit-scrollbar{display:none}
+nav button{flex:1 0 auto;border:none;background:transparent;color:var(--mut);padding:9px 16px;border-radius:980px;
+ cursor:pointer;font-size:14px;font-weight:500;font-family:inherit;white-space:nowrap;
+ transition:background .25s ease,color .25s ease,transform .15s ease}
+nav button:hover{color:var(--ink)}nav button:active{transform:scale(.96)}
+nav button.on{background:var(--seg-on);color:var(--ink);font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+main{padding:28px 24px 48px;max-width:1200px;margin:auto}
+section{animation:fadeUp .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* filters */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;align-items:center}
+select,input{padding:10px 16px;border:1px solid var(--line2);border-radius:12px;background:var(--card);color:var(--ink);
+ font-size:15px;font-family:inherit;outline:none;transition:border-color .2s ease,box-shadow .2s ease;max-width:100%}
+select:focus,input:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(0,113,227,.18)}
+input::placeholder{color:var(--mut2)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:24px;cursor:pointer;
+ box-shadow:var(--shadow);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s ease,background .35s ease}
+.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px) scale(1.005)}
+.card:active{transform:scale(.985)}
+.card h3{margin:0 0 8px;font-size:20px;font-weight:600;letter-spacing:-.02em}
+.code{color:var(--mut2);font-size:12px;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;padding:4px 11px;border-radius:980px;font-size:12px;font-weight:500;margin:2px 4px 2px 0;background:var(--tag-bg);color:var(--blue)}
+.tag.stage{background:var(--tag-stage);color:var(--tag-stage-ink);font-weight:600}
+.tag.risk{background:var(--tag-risk);color:var(--tag-risk-ink)}
+.tag.alert-high{background:rgba(255,59,48,.15);color:var(--red);font-weight:700}
+.tag.alert-med{background:var(--tag-risk);color:var(--tag-risk-ink);font-weight:600}
+.tag.pending{background:transparent;color:var(--tag-risk-ink);border:1px dashed var(--orange)}
+.score{display:flex;gap:20px;flex-wrap:wrap;margin-top:16px;font-size:13px;color:var(--mut)}
+.score b{color:var(--ink);font-size:17px;font-variant-numeric:tabular-nums}
+.bar{height:6px;background:var(--seg-bg);border-radius:980px;margin-top:6px;width:110px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:980px;background:linear-gradient(90deg,var(--blue),var(--teal));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.bar.r i{background:linear-gradient(90deg,var(--orange),var(--red))}
+.basis{font-size:14px;color:var(--mut);line-height:1.6;margin-top:10px}
+.basis b{color:var(--ink)}
+/* detail / panels */
+#detail{display:none}
+.back{display:inline-flex;align-items:center;gap:4px;background:none;border:none;color:var(--blue);cursor:pointer;
+ font-size:15px;font-weight:500;padding:6px 0;margin-bottom:14px;font-family:inherit;transition:opacity .2s}
+.back:hover{opacity:.7}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px;margin-bottom:16px;
+ box-shadow:var(--shadow);transition:background .35s ease}
+.panel h2{font-size:30px;font-weight:700;letter-spacing:-.025em}
+.panel h3{font-size:19px;font-weight:600;letter-spacing:-.015em;margin:20px 0 10px}
+.panel h3:first-child{margin-top:0}
+.tl{border-left:2px solid var(--line2);margin-left:6px;padding-left:24px}
+.ev{position:relative;padding:0 0 22px}
+.ev:before{content:"";position:absolute;left:-31px;top:5px;width:10px;height:10px;border-radius:50%;
+ background:var(--blue);border:2px solid var(--card);box-shadow:0 0 0 2px var(--line2)}
+.ev .d{color:var(--mut2);font-size:12px;font-weight:500}
+.ev h4{margin:4px 0 6px;font-size:16px;font-weight:600;letter-spacing:-.01em}
+.evidence{background:var(--bg);border-radius:14px;padding:14px 16px;font-size:13.5px;color:var(--mut);margin:10px 0;line-height:1.65}
+html[data-theme="dark"] .evidence{background:var(--card2)}
+.fields{font-size:13px;color:var(--mut);display:flex;gap:14px;flex-wrap:wrap}
+.fields b{color:var(--ink)}
+a{color:var(--blue);text-decoration:none;font-weight:500}
+a:hover{text-decoration:underline}
+/* tables */
+table{width:100%;border-collapse:collapse;background:var(--card)}
+th,td{padding:13px 16px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:top;line-height:1.5}
+th{color:var(--mut);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;background:transparent}
+tbody tr,table tr{transition:background .15s ease}
+table tr:hover td{background:var(--bg)}
+html[data-theme="dark"] table tr:hover td{background:var(--card2)}
+.pri{font-weight:700}.p1{color:var(--red)}.p2{color:var(--orange)}.p3{color:var(--mut2)}
+.note{font-size:12.5px;color:var(--mut2);line-height:1.7;margin-top:14px}
+.need{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:11px 0;font-size:14.5px}
+.need:last-child{border-bottom:none}
+.need b{font-variant-numeric:tabular-nums}
+footer{padding:8px 24px 40px;color:var(--mut2);font-size:12.5px;max-width:1200px;margin:auto;line-height:1.75}
+/* viz */
+.viz{height:380px;width:100%}.viz-lg{height:460px;width:100%}
+.vizgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:900px){.vizgrid{grid-template-columns:1fr}}
+.legend{font-size:12.5px;color:var(--mut2);margin:8px 0;line-height:1.6;flex:1 1 320px}
+/* vis-timeline overrides */
+.vis-timeline{border:none;font-family:inherit}
+.vis-panel.vis-center,.vis-panel.vis-left,.vis-panel.vis-top,.vis-panel.vis-bottom{border-color:var(--line)}
+.vis-time-axis .vis-text{color:var(--mut2);font-size:11px}
+.vis-time-axis .vis-grid.vis-minor{border-color:var(--line)}
+.vis-time-axis .vis-grid.vis-major{border-color:var(--line2)}
+.vis-labelset .vis-label{color:var(--mut);border-bottom:1px solid var(--line)}
+.vis-foreground .vis-group{border-bottom:1px solid var(--line)}
+.vis-item{font-size:11px;border-radius:980px;border:none;padding:2px 8px;background:var(--seg-bg);color:var(--ink)}
+.vis-item.ann{background:var(--blue);color:#fff}
+.vis-item.hire{background:var(--orange);color:#fff}
+.vis-item.vis-selected{box-shadow:0 0 0 3px rgba(0,113,227,.35)}
+/* responsive */
+@media(max-width:640px){
+ header{padding:44px 18px 4px}.themebtn{top:36px;right:18px}
+ main{padding:22px 18px 40px}nav{padding:0 18px;top:8px}
+ .panel{padding:20px}.kpi b{font-size:32px}
+ .score{gap:14px}.bar{width:88px}
+ th,td{padding:11px 12px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+ html{scroll-behavior:auto}
+}
+</style></head><body>
+<header><p class="eyebrow">Citi Cup · Track 2</p><h1>出海<span class="grad">罗盘</span></h1><p class="lede">公开信号驱动的中资出海信息平台。新能源产业链 × 东南亚 / 中东，为银行客户经理提供可审计的出海判断。</p>
+<button class="themebtn" id="themeBtn" onclick="toggleTheme()" aria-label="切换深色/浅色模式"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span id="themeLabel">深色</span></button>
+<div class="kpis" id="kpis"></div><div class="fresh" id="freshness"></div></header>
+<nav><div class="seg"><button class="on" onclick="show('list',this)">企业池</button><button onclick="show('pano',this)">全景三视图</button><button onclick="show('model',this)">模型验证</button><button onclick="show('actions',this)">客户经理行动清单</button><button onclick="show('backtest',this)">回测验证</button><button onclick="show('eco',this)">生态连接</button><button onclick="show('alerts',this)">风险预警</button><button onclick="show('method',this)">方法与合规</button></div></nav>
+<main>
+<section id="list">
+<div class="filters">
+<select id="fRegion"><option value="">全部区域</option><option>东南亚</option><option>中东</option></select>
+<select id="fStage"><option value="">全部阶段</option><option>意向</option><option>筹备</option><option>落地</option><option>扩张</option></select>
+<select id="fSeg"><option value="">全部环节</option></select>
+<input id="fQ" placeholder="搜索企业/国家…" oninput="render()">
+</div><div class="grid" id="grid"></div>
+</section>
+<section id="pano" style="display:none">
+<div class="filters"><select id="pCountry"><option value="">全部国家</option></select>
+<select id="pStage"><option value="">全部阶段</option><option>意向</option><option>筹备</option><option>落地</option><option>扩张</option></select>
+<span class="legend">联动：选国家/阶段 → 分布图、关系图谱、信号时间线同步过滤；点图谱企业节点或时间线信号进入企业详情（证据链）。地图为示意化国家分布，不使用未审国界底图/瓦片。</span></div>
+<div class="vizgrid">
+<div class="panel"><h3>国家分布与平均意向指数</h3><div id="chCountry" class="viz"></div></div>
+<div class="panel"><h3>存量阶段 vs 下一步推进概率</h3><div id="chScatter" class="viz"></div>
+<p class="note">横轴=规则意向指数（已出海存量），纵轴=逻辑回归预测未来12个月实质推进概率（增量）。右上=既有基础又在推进；左上=早期但动量强，最值得客户经理提前介入。</p></div>
+</div>
+<div class="panel"><h3>企业 — 国家 — 产业链图谱</h3><div id="cy" class="viz-lg"></div>
+<p class="legend">圆=企业（大小∝意向指数，颜色=阶段），菱形=国家，方形=产业链环节。点企业进详情，点国家联动过滤。</p></div>
+<div class="panel"><h3>信号时间线 · 按国家分组</h3><div id="timeline" class="viz-lg"></div>
+<p class="legend">深蓝=公告，金=官网招聘，其余=新闻。滚轮缩放、拖动平移；点信号进企业详情核验证据原文。</p></div>
+</section>
+<section id="model" style="display:none"></section>
+<section id="detail"></section>
+<section id="actions" style="display:none"></section>
+<section id="backtest" style="display:none"></section>
+<section id="eco" style="display:none"></section>
+<section id="alerts" style="display:none"></section>
+<section id="method" style="display:none"><div class="panel" id="methodBody"></div></section>
+</main>
+<footer>数据来源：上市公司法定披露公告（巨潮资讯/交易所）、企业官网与权威媒体公开报道，均为公开信息，逐条保留来源链接与证据原文片段。阶段判定与金融需求预测为透明规则推断（见「方法与合规」），置信度反映证据强度，不构成投资或授信建议。招标信息在本版中仅作定向核验，未做全量接入。</footer>
+<script src="data.js"></script>
+<script src="alerts.js"></script>
+<script src="model.js"></script>
+<script src="vendor/echarts.min.js"></script>
+<script src="vendor/cytoscape.min.js"></script>
+<script src="vendor/vis-timeline-graph2d.min.js"></script>
+<script>
+const D=window.DATA||{companies:[],meta:{}};
+const A=window.ALERTS||null;
+const M=window.MODEL||null;
+const MP={};(M?M.current_scores:[]).forEach(x=>MP[x.code]=x.model_prob);
+function fmtT(t){return t?String(t).replace('T',' ').slice(0,16):'—'}
+function freshness(){const el=document.getElementById('freshness');if(!el)return;
+if(!A){el.innerHTML='<span class="bad">⚠ 监控未运行：尚无 alerts.js（运行 monitor/monitor.py 生成）</span>';return}
+const m=A.meta||{},so=m.sources||{},g=so.gdelt||{},fx=so.fx||{},of=so.ofac||{},an=so.announcements||{};
+const st=x=>x==='ok'?'✅':x==='partial'?'⚠️部分失败':x==='failed'?'❌失败':'—';
+el.innerHTML=[
+`🕐 数据更新：${fmtT(m.generated_at)}（准实时监控）`,
+`${st(g.status)} 新闻GDELT 检查 ${fmtT(g.last_checked)} · 新增预警 ${g.new_alerts??0}`,
+`${st(fx.status)} 汇率 ECB数据日 ${fx.ecb_data_date||'—'} · er-api ${fmtT(fx.erapi_updated)||'—'}`,
+`${st(of.status)} OFAC名单 ${of.list_last_modified?fmtT(new Date(of.list_last_modified).toISOString()):'—'} · 检查 ${fmtT(of.last_checked)}${of.changed?' · 名单有变更':''}`,
+`📄 公告：每日批处理+人工核验（最近 ${an.last_verified||'—'}）`
+].map(x=>`<span>${esc(x)}</span>`).join("")}
+const NEEDS={"意向":[["国别与外汇管制简报","培育"],["账户预开户咨询","培育"],["汇率风险管理宣讲","培育"]],
+"筹备":[["境外账户开立（一点式介入）","高"],["资本金跨境汇款","高"],["投标/履约保函与信用证","高"],["项目融资","中"]],
+"落地":[["现金管理与银企直连","高"],["工资代发与供应商付款","高"],["供应链融资","中"],["远期外汇/期权对冲","高"]],
+"扩张":[["区域财资中心与跨境资金池","高"],["流动性管理（跨币种扫款）","高"],["内保外贷","中"],["海外资本市场服务","中"]]};
+const STAGE_W={"意向":25,"筹备":55,"落地":75,"扩张":90};
+function opp(c){let s=STAGE_W[c.stage]||30; s+=Math.min(10,(c.signals||[]).length*3); return Math.min(98,Math.round(s*(0.7+0.3*(c.confidence||.6))))}
+function risk(c){return Math.min(90,30+(c.risk_tags||[]).length*12)}
+function esc(s){return (s||"").replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]))}
+function kpis(){const cs=D.companies,ns=cs.reduce((a,c)=>a+(c.signals||[]).length,0);
+document.getElementById('kpis').innerHTML=[[cs.length,"企业池（家）"],[ns,"真实公开信号（条）"],[cs.filter(c=>c.regions.includes("东南亚")).length,"东南亚布局"],[cs.filter(c=>c.regions.includes("中东")).length,"中东布局"]].map(x=>`<div class="kpi"><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")}
+function segs(){const s=[...new Set(D.companies.map(c=>c.segment))];document.getElementById('fSeg').innerHTML='<option value="">全部环节</option>'+s.map(x=>`<option>${esc(x)}</option>`).join("")}
+function render(){const r=fRegion.value,st=fStage.value,sg=fSeg.value,q=fQ.value.trim();
+const list=D.companies.filter(c=>(!r||c.regions.includes(r))&&(!st||c.stage===st)&&(!sg||c.segment===sg)&&(!q||(c.name+c.countries.join("")).includes(q))).sort((a,b)=>opp(b)-opp(a));
+grid.innerHTML=list.map(c=>`<div class="card" onclick="detail('${c.code}')">
+<h3>${esc(c.name)} <span class="code">${esc(c.code)}</span></h3>
+<span class="tag stage">${c.stage4||c.stage} · ${c.stage}</span><span class="tag">出海意向指数 ${c.intention_index}</span><span class="tag stage">下一步推进概率 ${MP[c.code]!=null?Math.round(MP[c.code]*100)+'%':'—'}</span><span class="tag">${esc(c.segment)}</span>${c.countries.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}
+<div class="basis">${esc(c.basis)}</div>
+<div class="score"><div>机会分 <b>${opp(c)}</b><div class="bar"><i style="width:${opp(c)}%"></i></div></div>
+<div>风险分 <b>${risk(c)}</b><div class="bar r"><i style="width:${risk(c)}%"></i></div></div>
+<div>置信度 <b>${Math.round((c.confidence||0)*100)}%</b><div class="code">${(c.signals||[]).length} 条信号</div></div></div></div>`).join("")||'<p>无匹配企业</p>'}
+function detail(code){const c=D.companies.find(x=>x.code===code);if(!c)return;
+['list','pano','model','actions','backtest','eco','alerts','method'].forEach(x=>document.getElementById(x).style.display='none');
+const sig=[...(c.signals||[])].sort((a,b)=>a.date<b.date?-1:1);
+detailEl=document.getElementById('detail');detailEl.style.display='block';
+detailEl.innerHTML=`<button class="back" onclick="show('list')">← 返回企业池</button>
+<div class="panel"><h2 style="margin:0">${esc(c.name)} <span class="code">${esc(c.code)} · ${esc(c.segment)}</span></h2>
+<p>${c.countries.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}${(c.risk_tags||[]).map(x=>`<span class="tag risk">⚠ ${esc(x)}</span>`).join("")}</p>
+<div class="basis">${esc(c.basis)} <a href="${esc(c.source_url)}" target="_blank" rel="noopener">入选依据来源 ↗</a></div></div>
+<div class="panel"><h3>阶段判定：${c.stage}（置信度 ${Math.round((c.confidence||0)*100)}%）</h3>
+<p class="basis">${esc(c.stage_reason||"")}</p>
+<p class="note">判定规则：阶段权重（意向25/筹备55/落地75/扩张90）× 证据强度修正 + 信号数量加成；公告证据等级高于新闻，单一新闻信号置信度上限70%。每条判断均可下钻至下方证据链原文。</p>
+<h3>出海意向指数：${c.intention_index} / 100（可解释构成）</h3>
+${Object.entries(c.intention_parts||{}).map(([k,v])=>`<div class="need"><span>${k}</span><b>${v} 分</b></div>`).join("")}
+<p class="basis"><b>模型预测（逻辑回归）：</b>未来12个月实质推进概率 <b>${MP[c.code]!=null?Math.round(MP[c.code]*100)+'%':'—'}</b>。意向指数测存量阶段，模型概率测增量动量，两者互补；模型口径与验证见「模型验证」页，概率为试点模型估计，非授信依据。</p>
+<p class="note">指数=信号强度(≤40，公告加权)+信号多样性(≤25，含招聘领先信号)+阶段进展(≤25)+证据置信度(≤10)。官网四阶段：探索期/落地期/扩张期/成熟期；本池暂无成熟期样本，如实标注。产品匹配按四阶段×区域：探索期→海外账户咨询/外汇避险宣讲；落地期→跨境结算、贸易融资、海外账户、保函；扩张期→本地信贷、区域财资、跨境资金池；成熟期→全球现金管理与资本市场服务。</p>
+<h3>跨境金融需求预测</h3>${(NEEDS[c.stage]||[]).map(n=>`<div class="need"><span>${n[0]}</span><span class="pri ${n[1]==='高'?'p1':n[1]==='中'?'p2':'p3'}">优先级：${n[1]}</span></div>`).join("")}
+<p class="note">预测依据：出海阶段 × 银行产品映射表（账户、现金管理、贸易融资、外汇对冲、流动性管理），触发信号见时间线。</p></div>
+<div class="panel"><h3>信号时间线与证据链（${sig.length} 条）</h3>
+${sig.length?`<div class="tl">${sig.map(s=>`<div class="ev"><div class="d">${esc(s.date)} · ${esc(s.source_type)} · ${esc(s.signal_type)}</div>
+<h4>${esc(s.title)}</h4><div class="fields"><span>国家：${esc(s.country||"—")}</span><span>项目：${esc(s.project||"—")}</span><span>金额：${esc(s.amount||"未披露")}</span><span>阶段判断：<b>${esc(s.stage_judgment||"—")}</b></span></div>
+<div class="evidence">证据原文：「${esc(s.evidence)}」</div>
+<a href="${esc(s.source_url)}" target="_blank" rel="noopener">查看原始来源 ↗</a></div>`).join("")}</div>`:'<p class="basis">该企业信号样本尚在采集中（v1 优先覆盖重点企业），入选依据见上方来源。</p>'}
+${monitorSignals(c.name)}
+</div>`;window.scrollTo(0,0)}
+function monitorSignals(name){const list=((A&&A.alerts)||[]).filter(a=>a.type==='new_signal'&&a.company===name);
+if(!list.length)return '<p class="note">准实时监控：暂无该企业的新信号预警（最近检查 '+(A?fmtT(A.meta.generated_at):'未运行')+'）。</p>';
+return `<h3>监控新增信号（${list.length} 条 · 待核验）</h3><div class="tl">${list.map(a=>`<div class="ev"><div class="d">${fmtT(a.published_at)} · ${esc(a.source)} · 检出 ${fmtT(a.detected_at)}</div>
+<h4>${esc(a.title.replace(/^新信号：[^—]+— /,''))} <span class="tag pending">待核验</span>${a.priority==='high'?'<span class="tag alert-high">高优先级</span>':''}</h4>
+<div class="evidence">${esc(a.detail)}</div><a href="${esc(a.evidence_url)}" target="_blank" rel="noopener">查看原始来源 ↗</a></div>`).join("")}</div>`}
+function renderActions(){const rows=[...D.companies].sort((a,b)=>opp(b)-opp(a)).slice(0,15);
+actions.innerHTML=`<div class="panel" style="padding:0;overflow:auto"><table><tr><th>优先级</th><th>企业</th><th>阶段/区域</th><th>建议动作（首选产品）</th><th>触发依据</th><th>待核验</th></tr>
+${rows.map((c,i)=>`<tr><td class="pri ${i<5?'p1':i<10?'p2':'p3'}">P${i<5?1:i<10?2:3}</td><td><a href="#" onclick="detail('${c.code}');return false">${esc(c.name)}</a><div class="code">${esc(c.code)}</div></td>
+<td>${c.stage}<div class="code">${c.countries.join("、")}</div></td><td>${(NEEDS[c.stage]||[])[0][0]}</td>
+<td style="max-width:340px">${esc((c.signals&&c.signals.length)?c.signals[c.signals.length-1].title:c.basis)}</td>
+<td>${risk(c)>=55?"先做合规/制裁筛查":"常规KYC"}</td></tr>`).join("")}</table></div>
+<p class="note">排序规则：机会分降序；风险分≥55 的企业，动作前置合规核查（OFAC 等名单筛查在正式版接入，v1 为规则提示）。</p>`}
+function renderMethod(){methodBody.innerHTML=`<h3>方法与合规（答辩要点）</h3>
+<p class="basis"><b>数据组合：</b>巨潮资讯/交易所法定披露公告（主信号）+ 企业官网招聘（领先信号，正式版逐家接入；招聘平台禁止抓取，故不用）+ 新闻索引补充 + OFAC SDN 公开名单风险筛查（已真实执行：70家精确命中0家，误报候选经人工复核，见风险预警页）；招标信息海外覆盖有限，仅作定向核验。</p>
+<p class="basis"><b>可审计判断：</b>每个阶段判定与需求预测都保留来源链接、证据原文片段、日期与置信度；评分用透明规则而非黑箱模型，权重公开可调。</p>
+<p class="basis"><b>验证计划：</b>用已知出海里程碑做“时间旅行”回测——只用里程碑之前的信号，测提前量、召回率与 Top-K 精确率，并做信号消融（去掉招聘/新闻看增量）。</p>
+<p class="basis"><b>边界：</b>v1 为 ${D.companies.length} 家企业、${D.companies.reduce((a,c)=>a+(c.signals||[]).length,0)} 条人工核验信号样本；未覆盖企业如实标注“采集中”，不以虚构内容填充。生成于 ${esc(D.meta.generated||"")}。</p>`}
+function renderBacktest(){const b=D.backtest||{},s=b.summary||{};
+backtest.innerHTML=`<div class="panel"><h3>时间旅行回测 v1（${s.n_cases||0} 个已知出海里程碑）</h3>
+<p class="basis">命中 <b>${s.hits}/${s.n_cases}（${Math.round((s.hit_rate||0)*100)}%）</b>；提前量（${s.lead_days_exact_n} 案精确到日）中位 <b>${s.lead_days_median} 天</b>、均值 ${s.lead_days_mean} 天、范围 ${s.lead_days_min}–${s.lead_days_max} 天。</p>
+<p class="evidence">⚠ 口径警告：${esc(b.warning||"")}</p>
+<p class="basis"><b>消融：</b>${Object.entries(b.ablation||{}).map(([k,v])=>`${k} ${v.hits}/${v.total}`).join("；")}。去掉新闻命中显著下降，只看公告更低——多源信号是核心价值；招聘/招标因历史日期不可靠核实未纳入回测，须前瞻归档后再宣称贡献。</p></div>
+<div class="panel" style="padding:0;overflow:auto"><table><tr><th>企业</th><th>国家</th><th>里程碑</th><th>T日</th><th>T前判断</th><th>提前量(天)</th><th>命中</th></tr>
+${(b.cases||[]).map(x=>`<tr><td>${esc(x.company)}</td><td>${esc(x.country)}</td><td>${esc(x.milestone)}</td><td>${esc(x.T)}</td><td>${esc(x.judged_stage||"")}</td><td>${x.lead_days??"—"}</td><td>${x.hit?"✅":"❌ 未命中"}</td></tr>`).join("")}</table></div>`}
+function renderEco(){const cats=[["律师事务所","境外投资备案、并购、劳动与数据合规","探索期/落地期"],["会计师事务所","境外审计、税务筹划、转让定价","落地期/扩张期"],["咨询机构","选址、园区政策、供应链布局","探索期"],["海外园区","入园对接、厂房与本地用工","落地期"],["本地银行/支付","本地账户、工资代发、收单","落地期/扩张期"]];
+eco.innerHTML=`<div class="panel"><h3>生态连接 · 一站式服务资源目录（设计稿）</h3>
+<p class="basis">按官网要求设计服务资源目录与转介流程。<b>本版不虚构任何合作方</b>：目录只定义类别、服务内容、触发阶段与入驻核验标准（资质牌照、目标国覆盖、服务案例、利益冲突审查），正式合作方经银行准入后上架，平台记录转介与服务评价形成闭环。</p></div>
+<div class="panel" style="padding:0;overflow:auto"><table><tr><th>服务类别</th><th>服务内容</th><th>触发阶段</th><th>入驻核验</th></tr>
+${cats.map(c=>`<tr><td><b>${c[0]}</b></td><td>${c[1]}</td><td>${c[2]}</td><td>资质/牌照+目标国覆盖+案例核验</td></tr>`).join("")}</table></div>
+<p class="note">转介流程：客户经理在企业详情页一键发起 → 按国家/阶段匹配目录 → 客户授权后共享最小必要信息 → 服务进度与评价回写企业档案。</p>`}
+function renderAlerts(){const rows=D.companies.filter(c=>(c.risk_tags||[]).length).sort((a,b)=>risk(b)-risk(a)).slice(0,20);
+const list=(A&&A.alerts)||[],m=(A&&A.meta)||{},so=m.sources||{};
+const fxRows=Object.entries((A&&A.fx&&A.fx.changes_pct)||{});
+const typeName={new_signal:"📰 新信号",fx_volatility:"💱 汇率",ofac_hit:"🚨 合规"};
+alerts.innerHTML=`<div class="panel"><h3>准实时预警（监控层真实数据）</h3>
+<p class="basis">${A?`最近检查 <b>${fmtT(m.generated_at)}</b>，本轮新增 <b>${(m.run||{}).new_alerts??0}</b> 条，累计预警 <b>${list.length}</b> 条。数据源：GDELT新闻索引（约15分钟更新，${fmtT((so.gdelt||{}).last_checked)} 检查）· ECB参考汇率（数据日 ${(so.fx||{}).ecb_data_date||"—"}）· OFAC SDN名单（${fmtT((so.ofac||{}).last_checked)} 检查${(so.ofac||{}).changed?"，名单有变更":"，名单无变更"}）· 公告为每日批处理+人工核验。准实时=分钟~小时级，非毫秒级行情。`:"监控尚未运行：运行 monitor/monitor.py 后此处显示真实预警。"}</p>
+${fxRows.length?`<p class="basis"><b>汇率单日波动（兑人民币）：</b>${fxRows.map(([k,v])=>`${k} <b style="color:${Math.abs(v)>=0.5?"var(--red)":"inherit"}">${v>0?"+":""}${v}%</b>`).join(" · ")}（阈值 ±${(so.fx||{}).threshold_pct??0.5}% 触发预警）</p>`:""}
+</div>
+${list.length?`<div class="panel" style="padding:0;overflow:auto"><table><tr><th>优先级</th><th>类型</th><th>预警</th><th>时间</th><th>建议动作</th></tr>
+${list.slice(0,50).map(a=>`<tr><td><span class="tag ${a.priority==="high"?"alert-high":"alert-med"}">${a.priority==="high"?"高":"中"}</span></td><td>${typeName[a.type]||esc(a.type)}</td>
+<td style="max-width:460px"><b>${esc(a.title)}</b><div class="basis">${esc(a.detail)}</div><a href="${esc(a.evidence_url)}" target="_blank" rel="noopener">证据来源 ↗</a> <span class="code">${esc(a.source)} · ${esc(a.status)}</span></td>
+<td>${fmtT(a.published_at)}<div class="code">检出 ${fmtT(a.detected_at)}</div></td><td style="max-width:240px">${esc(a.suggested_action)}</td></tr>`).join("")}</table></div>`
+:`<div class="panel"><p class="basis">✅ 本轮检查无新预警（最近检查 ${A?fmtT(m.generated_at):"—"}）。无预警即如实显示，不生成演示数据。</p></div>`}
+<div class="panel"><h3>企业风险画像（静态标注）</h3><p class="basis">按风险分排序：目标国政策、汇率、合规标签源于企业信号与风险标注；OFAC SDN 名称筛查无命中仅表述为“SDN名称筛查未命中”，不等于无制裁风险。</p></div>
+<div class="panel" style="padding:0;overflow:auto"><table><tr><th>企业</th><th>阶段/国家</th><th>风险标签</th><th>风险分</th><th>建议动作</th></tr>
+${rows.map(c=>`<tr><td><a href="#" onclick="detail('${c.code}');return false">${esc(c.name)}</a></td><td>${c.stage4}<div class="code">${c.countries.join("、")}</div></td><td>${c.risk_tags.map(t=>`<span class="tag risk">${esc(t)}</span>`).join("")}</td><td><b>${risk(c)}</b></td><td>${risk(c)>=55?"推送客户经理：先合规核查再营销":"纳入周度风险简报"}</td></tr>`).join("")}</table></div>`}
+function show(id,btn){['list','pano','model','actions','backtest','eco','alerts','method'].forEach(x=>document.getElementById(x).style.display=x===id?'block':'none');
+document.getElementById('detail').style.display='none';
+document.querySelectorAll('nav .seg button').forEach(b=>b.classList.remove('on'));if(btn)btn.classList.add('on');
+if(id==='pano')renderPano();if(id==='model')renderModel();if(id==='actions')renderActions();if(id==='backtest')renderBacktest();if(id==='eco')renderEco();if(id==='alerts')renderAlerts();if(id==='method')renderMethod()}
+['fRegion','fStage','fSeg'].forEach(id=>document.getElementById(id).onchange=render);
+
+const STAGE_COLOR={"意向":"#ff9500","筹备":"#5856d6","落地":"#0071e3","扩张":"#34c759"};
+function isDark(){return document.documentElement.dataset.theme==='dark'}
+function chartInk(){return isDark()?'#a1a1a6':'#6e6e73'}
+function chartSplit(){return isDark()?'rgba(255,255,255,.09)':'rgba(0,0,0,.07)'}
+function axisStyle(){return{axisLabel:{color:chartInk()},axisLine:{lineStyle:{color:chartSplit()}},splitLine:{lineStyle:{color:chartSplit()}},nameTextStyle:{color:chartInk()}}}
+function toggleTheme(){const d=isDark()?'light':'dark';document.documentElement.dataset.theme=d;
+ try{localStorage.setItem('compass-theme',d)}catch(e){}
+ document.getElementById('themeLabel').textContent=d==='dark'?'浅色':'深色';
+ if(panoInit&&document.getElementById('pano').style.display!=='none')renderPano();
+ if(document.getElementById('model').style.display!=='none')renderModel()}
+let chCountry,chScatter,cy,timelineObj,panoInit=false;
+function panoCompanies(){const ct=pCountry.value,st=pStage.value;
+return D.companies.filter(c=>(!ct||c.countries.includes(ct))&&(!st||c.stage===st))}
+function renderPano(){
+ if(!panoInit){panoInit=true;
+  const countries=[...new Set(D.companies.flatMap(c=>c.countries))];
+  pCountry.innerHTML='<option value="">全部国家</option>'+countries.map(x=>`<option>${esc(x)}</option>`).join("");
+  pCountry.onchange=renderPano;pStage.onchange=renderPano;
+  chCountry=echarts.init(document.getElementById('chCountry'));
+  chScatter=echarts.init(document.getElementById('chScatter'));
+  chCountry.on('click',e=>{if(e.name){pCountry.value=e.name;renderPano()}});
+  chScatter.on('click',e=>{if(e.data&&e.data.code)detail(e.data.code)});
+ }
+ const cs=panoCompanies(),ct=pCountry.value;
+ const byCountry={};cs.forEach(c=>c.countries.forEach(k=>{if(ct&&k!==ct)return;
+   (byCountry[k]=byCountry[k]||[]).push(c)}));
+ const names=Object.keys(byCountry).sort((a,b)=>byCountry[b].length-byCountry[a].length);
+ chCountry.setOption({tooltip:{trigger:'axis'},legend:{data:['企业数','平均意向指数'],textStyle:{color:chartInk()},icon:'roundRect'},
+  xAxis:Object.assign({type:'category',data:names},axisStyle(),{axisLabel:{rotate:25,color:chartInk()}}),yAxis:[Object.assign({type:'value',name:'企业数'},axisStyle()),Object.assign({type:'value',name:'意向指数',max:100},axisStyle())],
+  series:[{name:'企业数',type:'bar',data:names.map(k=>byCountry[k].length),itemStyle:{color:'#0071e3',borderRadius:[6,6,0,0]}},
+          {name:'平均意向指数',type:'line',yAxisIndex:1,data:names.map(k=>Math.round(byCountry[k].reduce((a,c)=>a+c.intention_index,0)/byCountry[k].length)),itemStyle:{color:'#ff9500'}}]},true);
+ chScatter.setOption({tooltip:{formatter:e=>`${e.data.name}<br>意向指数 ${e.data.value[0]} · 推进概率 ${Math.round(e.data.value[1]*100)}%<br>${e.data.stage}`},
+  xAxis:Object.assign({name:'意向指数（存量）',min:30,max:105},axisStyle()),yAxis:Object.assign({name:'推进概率（增量）',min:0,max:0.55},axisStyle(),{axisLabel:{formatter:v=>Math.round(v*100)+'%',color:chartInk()}}),
+  series:[{type:'scatter',symbolSize:13,data:cs.map(c=>({name:c.name,code:c.code,stage:c.stage4,
+    value:[c.intention_index,MP[c.code]??0],itemStyle:{color:STAGE_COLOR[c.stage]||'#8e8e93',opacity:.88}}))}]},true);
+ // Cytoscape
+ const top=[...cs].sort((a,b)=>b.intention_index-a.intention_index).slice(0,36);
+ const els=[];const seen=new Set();
+ top.forEach(c=>{els.push({data:{id:'c'+c.code,label:c.name,kind:'company',code:c.code,stage:c.stage,idx:c.intention_index}});
+  c.countries.forEach(k=>{if(ct&&k!==ct)return;if(!seen.has('k'+k)){seen.add('k'+k);els.push({data:{id:'k'+k,label:k,kind:'country'}})}
+   els.push({data:{source:'c'+c.code,target:'k'+k}})});
+  if(!seen.has('s'+c.segment)){seen.add('s'+c.segment);els.push({data:{id:'s'+c.segment,label:c.segment,kind:'segment'}})}
+  els.push({data:{source:'c'+c.code,target:'s'+c.segment}});});
+ if(cy)cy.destroy();
+ cy=cytoscape({container:document.getElementById('cy'),elements:els,
+  style:[{selector:'node[kind="company"]',style:{'background-color':e=>STAGE_COLOR[e.data('stage')]||'#8e8e93',color:chartInk(),
+     width:e=>14+e.data('idx')/4,height:e=>14+e.data('idx')/4,label:'data(label)','font-size':10,'text-valign':'bottom'}},
+   {selector:'node[kind="country"]',style:{shape:'diamond','background-color':isDark()?'#f5f5f7':'#1d1d1f',color:chartInk(),width:34,height:34,label:'data(label)','font-size':12,'font-weight':'bold','text-valign':'bottom'}},
+   {selector:'node[kind="segment"]',style:{shape:'round-rectangle','background-color':'#ff9500',color:chartInk(),width:30,height:30,label:'data(label)','font-size':11,'text-valign':'bottom'}},
+   {selector:'edge',style:{width:1,'line-color':isDark()?'#48484a':'#d1d1d6','curve-style':'bezier',opacity:.65}}],
+  layout:{name:'cose',animate:false,padding:24,nodeRepulsion:9000,idealEdgeLength:90}});
+ cy.on('tap','node[kind="company"]',e=>detail(e.target.data('code')));
+ cy.on('tap','node[kind="country"]',e=>{pCountry.value=e.target.data('label');renderPano()});
+ // vis-timeline
+ const codes=new Set(cs.map(c=>c.code));const items=[];const groups=new Map();
+ D.companies.filter(c=>codes.has(c.code)).forEach(c=>(c.signals||[]).forEach((sg,i)=>{
+   const d=String(sg.date).slice(0,10);if(!/^\d{4}-\d{2}-\d{2}$/.test(d))return;
+   if(ct&&sg.country!==ct)return;
+   if(!groups.has(sg.country))groups.set(sg.country,{id:sg.country,content:sg.country});
+   items.push({id:c.code+'-'+i,group:sg.country,start:d,code:c.code,
+     content:c.name+'·'+sg.signal_type,title:`${c.name} ${d} ${sg.title}`,
+     className:sg.source_type==='公告'?'ann':(sg.source_type.includes('招聘')?'hire':'')});}));
+ if(timelineObj)timelineObj.destroy();
+ timelineObj=new vis.Timeline(document.getElementById('timeline'),
+   new vis.DataSet(items),new vis.DataSet([...groups.values()]),
+   {stack:true,maxHeight:'440px',zoomMin:86400000*30,orientation:'top',
+    start:'2023-01-01',end:'2027-03-31'});
+ timelineObj.on('select',e=>{if(e.items.length){const it=items.find(x=>x.id===e.items[0]);if(it)detail(it.code)}});
+ setTimeout(()=>{chCountry.resize();chScatter.resize();if(cy)cy.resize()},50);
+}
+function pct(x){return x==null?'—':Math.round(x*100)+'%'}
+function renderModel(){const el=document.getElementById('model');
+ if(!M){el.innerHTML='<div class="panel">模型数据未生成（model.js 缺失）。</div>';return}
+ const ts=M.time_split,te=ts.test,tr=ts.train,gc=M.group_cv,fp=M.full_panel;
+ const row=(name,x,rule)=>`<tr><td><b>${name}</b></td><td>${x.n}（正例${x.pos}，${pct(x.pos_rate)}）</td>
+  <td>${pct(x.precision)}</td><td>${pct(x.recall)}</td><td><b>${x.pr_auc}</b></td><td>${x.roc_auc}</td>
+  <td>${pct(x.precision_at_10)}</td><td>${x.brier}</td><td>${rule??'—'}</td></tr>`;
+ el.innerHTML=`<div class="panel"><h3>模型验证：从规则权重到可验证概率</h3>
+ <p class="basis"><b>问题定义：</b>活跃企业-季度（季度初已有≥1条已核验信号）→ 未来12个月是否出现<b>实质出海推进事件</b>（对外投资/设立子公司/投资建厂/合资/开工奠基/工程中标/投产/量产/扩产等；意向、框架、战略合作、招聘、供货合同不算）。特征只用季度起始日之前的信号（近12个月计数、多样性、时近、累计阶段等13个可数特征），事件本身不入特征，防泄漏。2026年季度标签未到期（删失）剔除。</p>
+ <p class="basis"><b>模型：</b>L2逻辑回归（scikit-learn，BSD-3；强正则C=0.1，不用类别加权以保校准）。主面板 ${M.panel_n} 行、正例 ${M.panel_pos}（${pct(M.panel_pos_rate)}）；负样本=未来12个月无实质推进的活跃企业-季度。</p></div>
+ <div class="panel" style="padding:0;overflow:auto"><table>
+ <tr><th>验证口径</th><th>样本</th><th>精确率</th><th>召回</th><th>PR-AUC</th><th>ROC-AUC</th><th>Precision@10</th><th>Brier</th><th>规则版PR-AUC</th></tr>
+ ${row('时间切分·测试（2024Q1起）',te,ts.rule_test_pr_auc)}
+ ${row('时间切分·训练（≤2023Q4）',tr,'—')}
+ ${row('按企业分组5折交叉验证',gc,gc.rule_pr_auc)}
+ ${row('全量面板对照（含无信号季度）·测试',fp.test,fp.rule_test_pr_auc)}
+ </table></div>
+ <div class="vizgrid"><div class="panel"><h3>特征系数（标准化后，odds ratio）</h3><div id="chCoef" class="viz"></div>
+ <p class="note">负系数解读：已累计多次实质推进/阶段越高，未来12个月再推进概率越低（饱和效应，也含每家信号采集条数有限的样本效应）；信号类型多样性与新闻动量为正。招聘特征在面板期近乎全零已剔除，待前瞻归档后重估。</p></div>
+ <div class="panel"><h3>校准（时间切分测试集）</h3><div id="chCal" class="viz"></div>
+ <p class="note">预测均值 vs 实际发生率；样本小，高概率档仅${te.calibration.length?te.calibration[te.calibration.length-1].n:0}例，校准只作粗检。阈值${te.threshold}由训练集F1选定。</p></div></div>
+ <div class="panel"><h3>当前推进概率 Top 15（2026-12-28 打分）</h3>
+ ${M.current_scores.slice(0,15).map((x,i)=>`<div class="need"><span>${i+1}. <a href="#" onclick="detail('${x.code}');return false">${esc(x.name)}</a>（意向指数${x.intention_index}）</span><b>${pct(x.model_prob)}</b></div>`).join("")}
+ <p class="note">模型概率与意向指数的 Spearman 相关为 ${M.spearman_model_vs_intention}（负相关）：指数奖励已落地存量，模型捕捉下一步动量——两者并列使用，避免只盯已扩张企业。</p></div>
+ <div class="panel"><h3>命中与失败案例（测试集）</h3>
+ <p class="basis"><b>高概率命中：</b>${M.test_top_hits.map(x=>`${esc(x.company)} ${x.quarter}（${pct(x.prob)}）→ ${esc(x.next_event)}`).join('；')}</p>
+ <p class="basis"><b>误报（高概率未推进）：</b>${M.test_false_positives.map(x=>`${esc(x.company)} ${x.quarter}（${pct(x.prob)}）`).join('；')}——信号活跃但12个月内无已核验实质事件，可能为推进延迟或信号漏采集。</p>
+ <p class="basis"><b>漏报（低概率却推进）：</b>${M.test_false_negatives.map(x=>`${esc(x.company)} ${x.quarter}（${pct(x.prob)}）→ ${esc(x.next_event)}`).join('；')}——长期沉默后突然推进，公开信号覆盖不足的典型情形。</p></div>
+ <div class="panel"><h3>局限（主动披露）</h3>${M.limitations.map(x=>`<p class="basis">• ${esc(x)}</p>`).join("")}</div>`;
+ const coef=[...M.coefficients].reverse();
+ (echarts.getInstanceByDom(document.getElementById('chCoef'))||echarts.init(document.getElementById('chCoef'))).setOption({tooltip:{formatter:e=>`${e.name}<br>系数 ${e.data.coef} · odds ratio ${e.data.or}`},
+  grid:{left:150,right:30},xAxis:Object.assign({type:'value'},axisStyle()),yAxis:Object.assign({type:'category',data:coef.map(x=>x.feature)},axisStyle()),
+  series:[{type:'bar',data:coef.map(x=>({value:x.coef,coef:x.coef,or:x.odds_ratio,
+    itemStyle:{color:x.coef>=0?'#34c759':'#ff9500',borderRadius:5}}))}]});
+ (echarts.getInstanceByDom(document.getElementById('chCal'))||echarts.init(document.getElementById('chCal'))).setOption({tooltip:{trigger:'axis'},legend:{data:['预测均值','实际发生率'],textStyle:{color:chartInk()},icon:'roundRect'},
+  xAxis:Object.assign({type:'category',data:te.calibration.map(x=>x.bin+' (n='+x.n+')')},axisStyle()),
+  yAxis:Object.assign({type:'value',max:0.8},axisStyle(),{axisLabel:{formatter:v=>Math.round(v*100)+'%',color:chartInk()}}),
+  series:[{name:'预测均值',type:'bar',data:te.calibration.map(x=>x.pred_mean),itemStyle:{color:'#0071e3',borderRadius:[6,6,0,0]}},
+          {name:'实际发生率',type:'bar',data:te.calibration.map(x=>x.obs_rate),itemStyle:{color:'#ff9500'}}]});
+}
+
+kpis();freshness();segs();render();
+document.getElementById('themeLabel').textContent=isDark()?'浅色':'深色';
+let rzT;addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(()=>{if(chCountry)chCountry.resize();if(chScatter)chScatter.resize();if(cy)cy.resize()},150)});
+</script></body></html>

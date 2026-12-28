@@ -1,0 +1,4238 @@
+{
+ "meta": {
+  "generated": "2026-12-28",
+  "version": "v2-中期包",
+  "scope": "新能源产业链 × 东南亚/中东",
+  "note": "公开信号人工核验样本；来源链接逐条保留；官网赛题名：出海罗盘——企业出海金融服务平台"
+ },
+ "companies": [
+  {
+   "name": "隆基绿能",
+   "code": "601012",
+   "segment": "光伏/储能",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚",
+    "越南"
+   ],
+   "basis": "马来西亚组件厂一期投产且越南有电池组件产能",
+   "source_url": "https://www.caixin.com/2023-10-18/102118349.html",
+   "stage": "扩张",
+   "stage_reason": "东南亚多基地已投产并扩产",
+   "confidence": 0.9,
+   "risk_tags": [
+    "贸易壁垒",
+    "产能利用率",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2023-10-17",
+     "title": "马来西亚双文丹组件工厂一期投产",
+     "source_url": "https://www.caixin.com/2023-10-18/102118349.html",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "马来西亚",
+     "project": "双文丹组件工厂总产能8.8GW首期2.8GW",
+     "amount": "总投资18亿令吉（约合人民币28亿元）",
+     "stage_judgment": "落地",
+     "evidence": "位于西马来西亚的光伏组件工厂一期正式投产"
+    },
+    {
+     "date": "2024-06-07",
+     "title": "澄清马来西亚工厂生产及越南电池临时停产",
+     "source_url": "https://fund.eastmoney.com/a/202406083099832655.html",
+     "source_type": "新闻",
+     "signal_type": "产能调整",
+     "country": "越南",
+     "project": "越南电池工厂临时性停产、组件工厂生产",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "越南电池工厂因市场原因临时性停产"
+    }
+   ],
+   "subsegment": "光伏硅片/电池/组件",
+   "stage4": "扩张期",
+   "intention_index": 62,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "晶科能源",
+   "code": "688223",
+   "segment": "光伏/储能",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "与沙特PIF子公司合资建10GW电池组件项目",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2024-07-17/1220653728.PDF",
+   "stage": "筹备",
+   "stage_reason": "已签股东协议，公告称尚需备案审批",
+   "confidence": 0.95,
+   "risk_tags": [
+    "审批不确定性",
+    "国别政策",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2023-10-19",
+     "title": "与ACWA Power签3.8GW组件协议",
+     "source_url": "https://news.cnstock.com/news,bwkx-202310-5137302.htm",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "沙特阿拉伯",
+     "project": "PIF 3项目3.8吉瓦组件",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "签署3.8吉瓦 PIF 3项目组件协议"
+    },
+    {
+     "date": "2024-07-17",
+     "title": "沙特合资建设10GW高效电池及组件项目",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2024-07-17/1220653728.PDF",
+     "source_type": "公告",
+     "signal_type": "对外投资",
+     "country": "沙特阿拉伯",
+     "project": "10GW高效电池及组件项目",
+     "amount": "约36.93亿沙特里亚尔（约合9.85亿美元）",
+     "stage_judgment": "筹备",
+     "evidence": "在沙特阿拉伯成立合资公司建设10GW高效电池及组件项目"
+    }
+   ],
+   "subsegment": "光伏电池/组件",
+   "stage4": "落地期",
+   "intention_index": 72,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 16,
+    "证据置信度": 10
+   }
+  },
+  {
+   "name": "天合光能",
+   "code": "688599",
+   "segment": "光伏/储能",
+   "regions": [
+    "东南亚",
+    "中东"
+   ],
+   "countries": [
+    "印度尼西亚",
+    "阿联酋",
+    "泰国",
+    "越南"
+   ],
+   "basis": "印尼合资工厂投产且阿联酋一体化基地签备忘录",
+   "source_url": "https://www.solarbe.com/topic/show-htm-itemid-641.html",
+   "stage": "扩张",
+   "stage_reason": "印尼已投产，阿联酋仍为意向",
+   "confidence": 0.9,
+   "risk_tags": [
+    "意向项目不确定性",
+    "贸易壁垒",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2023-10-19",
+     "title": "签署阿联酋项目合作谅解备忘录",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2023-10-19/1218078093.PDF",
+     "source_type": "公告",
+     "signal_type": "对外投资意向",
+     "country": "阿联酋",
+     "project": "5万吨硅料、30GW硅片和5GW电池组件",
+     "amount": "未披露",
+     "stage_judgment": "意向",
+     "evidence": "规划中的产能包括约5万吨高纯硅料"
+    },
+    {
+     "date": "2025-06-19",
+     "title": "印尼合资工厂全面投产",
+     "source_url": "https://www.solarbe.com/topic/show-htm-itemid-641.html",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "1GW电池组件一体化工厂",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "电池组件一体化工厂全面投产"
+    }
+   ],
+   "subsegment": "光伏硅料/硅片/电池组件/储能",
+   "stage4": "扩张期",
+   "intention_index": 80,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "晶澳科技",
+   "code": "002459",
+   "segment": "光伏/储能",
+   "regions": [
+    "东南亚",
+    "中东"
+   ],
+   "countries": [
+    "越南",
+    "阿曼"
+   ],
+   "basis": "越南5GW电池扩产并拟建阿曼电池组件项目",
+   "source_url": "https://www.cls.cn/detail/1894810",
+   "stage": "扩张",
+   "stage_reason": "越南已布局，阿曼拟投资建设",
+   "confidence": 0.92,
+   "risk_tags": [
+    "贸易保护",
+    "融资",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2023-08-31",
+     "title": "投资越南年产5GW高效电池项目",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2023-08-31/1217717883.PDF",
+     "source_type": "公告",
+     "signal_type": "对外投资",
+     "country": "越南",
+     "project": "越南年产5GW高效电池项目",
+     "amount": "271,465.83万元",
+     "stage_judgment": "筹备",
+     "evidence": "越南年产 5GW 高效电池项目"
+    },
+    {
+     "date": "2024-12-19",
+     "title": "拟投资阿曼6GW电池和3GW组件项目",
+     "source_url": "https://www.cls.cn/detail/1894810",
+     "source_type": "新闻",
+     "signal_type": "对外投资",
+     "country": "阿曼",
+     "project": "年产6GW电池和3GW组件",
+     "amount": "人民币39.57亿元",
+     "stage_judgment": "筹备",
+     "evidence": "拟投资建设阿曼年产6GW高效太阳能电池"
+    }
+   ],
+   "subsegment": "光伏硅片/电池/组件",
+   "stage4": "扩张期",
+   "intention_index": 80,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "阳光电源",
+   "code": "300274",
+   "segment": "光伏/储能",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "沙特7.8GWh储能签约并全容量并网",
+   "source_url": "https://www.cnstock.com/commonDetail/605187",
+   "stage": "落地",
+   "stage_reason": "项目已并网交付",
+   "confidence": 0.95,
+   "risk_tags": [
+    "长周期运维",
+    "回款",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2024-07-16",
+     "title": "与沙特ALGIHAZ签约7.8GWh储能项目",
+     "source_url": "https://www.yicai.com/news/102193004.html",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "沙特阿拉伯",
+     "project": "7.8GWh储能项目三站点",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "公司与沙特ALGIHAZ成功签约全球最大储能项目"
+    },
+    {
+     "date": "2025-12-18",
+     "title": "沙特7.8GWh储能全容量并网",
+     "source_url": "https://www.cnstock.com/commonDetail/605187",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "沙特阿拉伯",
+     "project": "7.8GWh储能项目",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "沙特7.8GWh储能项目全容量并网"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "招聘：O&M Engineer - Israel",
+     "source_url": "https://sungrow-emea.jobs.personio.com/job/2927705",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "以色列",
+     "project": "以色列 / Petah Tikva",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "operation and maintenance across utility-scale PV and ESS installations｜解读：中东本地运维工程师（希伯来语+英语）表明光伏/储能项目进入运营期并需本地服务团队。"
+    }
+   ],
+   "subsegment": "光伏逆变器/储能系统",
+   "stage4": "落地期",
+   "intention_index": 86,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 25,
+    "阶段进展": 21,
+    "证据置信度": 10
+   }
+  },
+  {
+   "name": "TCL中环",
+   "code": "002129",
+   "segment": "光伏/储能",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "与PIF子公司等合资建沙特20GW晶体晶片工厂",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2024-07-17/1220653747.PDF",
+   "stage": "筹备",
+   "stage_reason": "已签股东协议，未见投产披露",
+   "confidence": 0.95,
+   "risk_tags": [
+    "建设周期",
+    "国别政策",
+    "融资"
+   ],
+   "signals": [
+    {
+     "date": "2023-10-17",
+     "title": "与Vision Industries签联合开发协议",
+     "source_url": "https://m.jiemian.com/article/10242771.html",
+     "source_type": "新闻",
+     "signal_type": "对外投资意向",
+     "country": "沙特阿拉伯",
+     "project": "晶体晶片项目一期20GW",
+     "amount": "未披露",
+     "stage_judgment": "意向",
+     "evidence": "双方明确项目一期设计产能为20 GW"
+    },
+    {
+     "date": "2024-07-16",
+     "title": "中东项目投资签约股东协议",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2024-07-17/1220653747.PDF",
+     "source_type": "公告",
+     "signal_type": "对外投资",
+     "country": "沙特阿拉伯",
+     "project": "年产20GW光伏晶体晶片项目",
+     "amount": "总投资额预计约为20.8亿美元",
+     "stage_judgment": "筹备",
+     "evidence": "共同在沙特建设年产20GW光伏晶体晶片项目"
+    }
+   ],
+   "subsegment": "光伏晶体/晶片",
+   "stage4": "落地期",
+   "intention_index": 72,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 16,
+    "证据置信度": 10
+   }
+  },
+  {
+   "name": "通威股份",
+   "code": "600438",
+   "segment": "光伏/储能",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "为沙特Muwayh项目供应1.175GW组件",
+   "source_url": "https://www.pv-magazine.com/2024/09/27/chinese-pv-industry-brief-tongwei-secures-1-17-gw-order-in-saudi-arabia/",
+   "stage": "落地",
+   "stage_reason": "已签供货协议，交付为落地信号",
+   "confidence": 0.88,
+   "risk_tags": [
+    "客户集中",
+    "价格波动",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2024-09-27",
+     "title": "获沙特1.175GW组件供货协议",
+     "source_url": "https://www.pv-magazine.com/2024/09/27/chinese-pv-industry-brief-tongwei-secures-1-17-gw-order-in-saudi-arabia/",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "沙特阿拉伯",
+     "project": "Muwayh项目1.175GW组件",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "landed a 1.17 GW solar panel order"
+    }
+   ],
+   "subsegment": "光伏硅料/电池/组件",
+   "stage4": "落地期",
+   "intention_index": 48,
+   "intention_parts": {
+    "信号强度(公告加权)": 10,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "阿特斯",
+   "code": "688472",
+   "segment": "光伏/储能",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "泰国"
+   ],
+   "basis": "泰国三期电池组件扩产项目在春武里正常在建（披露口径）",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2026-07-09/1225415375.PDF",
+   "stage": "扩张",
+   "stage_reason": "泰国扩产在建",
+   "confidence": 0.85,
+   "risk_tags": [
+    "贸易壁垒",
+    "建设进度",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2026-07-09",
+     "title": "披露泰国三期电池组件扩产项目在建",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2026-07-09/1225415375.PDF",
+     "source_type": "公告",
+     "signal_type": "对外投资",
+     "country": "泰国",
+     "project": "泰国三期电池组件扩产项目",
+     "amount": "预算38.50亿元（披露表口径）",
+     "stage_judgment": "扩张",
+     "evidence": "泰国三期电池组件扩产项目 38.50 95.58% 泰国春武里"
+    }
+   ],
+   "subsegment": "光伏电池/组件/储能",
+   "stage4": "扩张期",
+   "intention_index": 61,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "锦浪科技",
+   "code": "300763",
+   "segment": "光伏/储能",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "越南"
+   ],
+   "basis": "投资者关系记录披露越南工厂试生产逆变器",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2024-04-29/1219896669.PDF",
+   "stage": "落地",
+   "stage_reason": "越南工厂已试生产",
+   "confidence": 0.88,
+   "risk_tags": [
+    "产能爬坡",
+    "汇率",
+    "渠道竞争"
+   ],
+   "signals": [
+    {
+     "date": "2024-04-28",
+     "title": "越南工厂试生产并网和储能逆变器",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2024-04-29/1219896669.PDF",
+     "source_type": "公告",
+     "signal_type": "投产",
+     "country": "越南",
+     "project": "越南逆变器工厂",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "目前还是试生产，主要产品为并网和储能逆变器"
+    },
+    {
+     "date": "2026-12-28",
+     "title": "招聘：Technical & Service Manager - Thailand",
+     "source_url": "https://www.solisinverters.com/ph/jobs/40289f488abdc434018abfa059de3ae3",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "泰国",
+     "project": "泰国 / Bangkok",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "pre-sales and after sales technical support…Based in Bangkok, Thailand｜解读：曼谷常驻技术/售后经理（本地语言+中英文）表明泰国市场从出口销售转向本地服务网络建设。"
+    }
+   ],
+   "subsegment": "光伏/储能逆变器",
+   "stage4": "落地期",
+   "intention_index": 85,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 25,
+    "阶段进展": 21,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "派能科技",
+   "code": "688063",
+   "segment": "光伏/储能",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "越南",
+    "菲律宾"
+   ],
+   "basis": "与越南DAT集团签150MWh储能协议并设区域服务中心",
+   "source_url": "http://anhuionline.cn/cs/96993.html",
+   "stage": "扩张",
+   "stage_reason": "已有服务中心并新增交付协议",
+   "confidence": 0.82,
+   "risk_tags": [
+    "客户履约",
+    "汇率",
+    "本地化服务"
+   ],
+   "signals": [
+    {
+     "date": "2026-03-18",
+     "title": "与越南DAT集团签150MWh储能协议",
+     "source_url": "http://anhuionline.cn/cs/96993.html",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "越南",
+     "project": "交付150MWh储能系统",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "派能科技将向DAT集团交付150MWh储能系统"
+    }
+   ],
+   "subsegment": "储能电池系统",
+   "stage4": "扩张期",
+   "intention_index": 51,
+   "intention_parts": {
+    "信号强度(公告加权)": 10,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "宁德时代",
+   "code": "300750",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼动力电池全产业链项目已投产电芯工厂",
+   "source_url": "https://mcn.solarbe.com/news/20261211/50041084.html",
+   "stage": "扩张",
+   "stage_reason": "2022年公告投资，2026年卡拉旺电芯工厂投产且规划扩产",
+   "confidence": 0.95,
+   "risk_tags": [
+    "本地化率",
+    "镍资源政策",
+    "大额资本开支"
+   ],
+   "signals": [
+    {
+     "date": "2022-04-15",
+     "title": "控股子公司在印尼投资动力电池产业链项目",
+     "source_url": "https://m.10jqka.com.cn/20220415/c35451625.shtml",
+     "source_type": "公告",
+     "signal_type": "对外投资",
+     "country": "印度尼西亚",
+     "project": "印尼动力电池产业链项目",
+     "amount": "不超过59.68亿美元",
+     "stage_judgment": "筹备",
+     "evidence": "拟在印度尼西亚投资建设动力电池产业链项目"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "印尼卡拉旺电芯工厂正式投产",
+     "source_url": "https://mcn.solarbe.com/news/20261211/50041084.html",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "卡拉旺电芯工厂",
+     "amount": "项目规划总投资近60亿美元",
+     "stage_judgment": "扩张",
+     "evidence": "位于西爪哇省卡拉旺的电芯工厂正式投产"
+    }
+   ],
+   "subsegment": "动力/储能电芯及产业链",
+   "stage4": "扩张期",
+   "intention_index": 81,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 25,
+    "证据置信度": 10
+   }
+  },
+  {
+   "name": "亿纬锂能",
+   "code": "300014",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚"
+   ],
+   "basis": "马来西亚首个海外量产基地并扩建储能电池",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-27/1224017959.PDF",
+   "stage": "扩张",
+   "stage_reason": "圆柱电池已量产，2025年公告再投储能项目",
+   "confidence": 0.95,
+   "risk_tags": [
+    "审批备案",
+    "地契周期",
+    "贸易摩擦"
+   ],
+   "signals": [
+    {
+     "date": "2025-06-27",
+     "title": "孙公司拟在马来西亚投资新型储能电池项目",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-27/1224017959.PDF",
+     "source_type": "公告",
+     "signal_type": "对外投资",
+     "country": "马来西亚",
+     "project": "马来西亚新型储能项目",
+     "amount": "不超过人民币865,377.96万元",
+     "stage_judgment": "扩张",
+     "evidence": "投资建设新型储能电池项目"
+    },
+    {
+     "date": "2026-12-08",
+     "title": "马来西亚基地实现量产报道",
+     "source_url": "http://www.jjckb.cn/20261208/4a14a05b61b541eca19a7a1bdb03d5f4/c.html",
+     "source_type": "新闻",
+     "signal_type": "量产",
+     "country": "马来西亚",
+     "project": "居林生产基地",
+     "amount": "投资额达35.7亿林吉特",
+     "stage_judgment": "扩张",
+     "evidence": "首个实现量产的海外生产基地"
+    },
+    {
+     "date": "2026-11-30（页面更新日期）",
+     "title": "招聘：设备工程师",
+     "source_url": "https://wecruit.hotjob.cn/SU630487ca0dcad45aa7768a79/pb/posDetail.html?postId=6b1914fe503557f4a86c9c87&postType=society",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "马来西亚",
+     "project": "马来西亚 / 页面未标注城市",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "负责自动化设备的日常运行维护…参与新设备选型、安装调试及技术改造｜解读：马来西亚基地设备维护+新设备安装调试岗，与海外量产基地扩建/产能爬坡相呼应。"
+    }
+   ],
+   "subsegment": "圆柱/储能电池",
+   "stage4": "扩张期",
+   "intention_index": 100,
+   "intention_parts": {
+    "信号强度(公告加权)": 40,
+    "信号多样性(含招聘)": 25,
+    "阶段进展": 25,
+    "证据置信度": 10
+   }
+  },
+  {
+   "name": "国轩高科",
+   "code": "002074",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "泰国",
+    "越南",
+    "印度尼西亚"
+   ],
+   "basis": "泰国Pack与越南电芯合资工厂均已布局",
+   "source_url": "https://www.caixin.com/2023-12-08/102144099.html?sourceEntityId=102151405",
+   "stage": "扩张",
+   "stage_reason": "泰国首款电池包下线，越南合资电芯厂开工建设",
+   "confidence": 0.9,
+   "risk_tags": [
+    "本地化率",
+    "合资伙伴依赖",
+    "客户集中"
+   ],
+   "signals": [
+    {
+     "date": "2022-11-19",
+     "title": "与VinES合资越南电池厂开工",
+     "source_url": "https://cnevpost.com/2022/11/19/gotion-vingroup-begin-construction-of-plant-in-vietnam/",
+     "source_type": "新闻",
+     "signal_type": "开工建设",
+     "country": "越南",
+     "project": "越南磷酸铁锂电池厂",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "begun construction of a battery plant"
+    },
+    {
+     "date": "2023-12-07",
+     "title": "泰国合资工厂首款电池产品下线",
+     "source_url": "https://www.caixin.com/2023-12-08/102144099.html?sourceEntityId=102151405",
+     "source_type": "新闻",
+     "signal_type": "投产下线",
+     "country": "泰国",
+     "project": "泰国电池包合资工厂",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "第一款电池包产品正式下线"
+    }
+   ],
+   "subsegment": "动力电池电芯/Pack",
+   "stage4": "扩张期",
+   "intention_index": 62,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "欣旺达",
+   "code": "300207",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "泰国",
+    "越南"
+   ],
+   "basis": "泰国动力电池基地一期投产、越南消费电芯基地开工",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225160490.PDF",
+   "stage": "扩张",
+   "stage_reason": "年报披露泰国一期投产二期筹备，越南基地开工",
+   "confidence": 0.92,
+   "risk_tags": [
+    "大额资本开支",
+    "本地用工",
+    "回收政策"
+   ],
+   "signals": [
+    {
+     "date": "2025-03-13",
+     "title": "泰国BOI批准超500亿泰铢电池投资",
+     "source_url": "https://www.ithome.com/0/837/531.htm",
+     "source_type": "新闻",
+     "signal_type": "投资批准",
+     "country": "泰国",
+     "project": "春武里电池生产设施",
+     "amount": "超500亿泰铢",
+     "stage_judgment": "落地",
+     "evidence": "批准欣旺达电子投资超 500 亿泰铢"
+    },
+    {
+     "date": "2026-04-24",
+     "title": "2025年年报摘要披露泰国一期投产",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225160490.PDF",
+     "source_type": "公告",
+     "signal_type": "投产披露",
+     "country": "泰国",
+     "project": "泰国动力电池生产基地",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "泰国动力电池生产基地一期项目投产"
+    }
+   ],
+   "subsegment": "消费/动力/储能电芯",
+   "stage4": "扩张期",
+   "intention_index": 80,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "比亚迪",
+   "code": "002594",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "越南",
+    "泰国",
+    "印度尼西亚"
+   ],
+   "basis": "以技术合作在越南建成首座海外电池工厂",
+   "source_url": "https://cn.baochinhphu.vn/print/%E6%8A%95%E8%B5%84%E6%80%BB%E9%A2%9D13%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84KIMLONG%E7%94%B5%E6%B1%A0%E5%B7%A5%E5%8E%82%E6%AD%A3%E5%BC%8F%E7%AB%A3%E5%B7%A5-116261217175403611.htm",
+   "stage": "扩张",
+   "stage_reason": "越南电池厂一期投运且二期扩至6GWh",
+   "confidence": 0.9,
+   "risk_tags": [
+    "技术合作模式",
+    "本地化率",
+    "电芯未本地化"
+   ],
+   "signals": [
+    {
+     "date": "2026-01-27",
+     "title": "与金龙汽车签署战略合作并开工",
+     "source_url": "https://cn.baochinhphu.vn/print/%E6%8A%95%E8%B5%84%E6%80%BB%E9%A2%9D13%E4%BA%BF%E7%BE%8E%E5%85%83%E7%9A%84KIMLONG%E7%94%B5%E6%B1%A0%E5%B7%A5%E5%8E%82%E6%AD%A3%E5%BC%8F%E7%AB%A3%E5%B7%A5-116261217175403611.htm",
+     "source_type": "新闻",
+     "signal_type": "战略合作",
+     "country": "越南",
+     "project": "顺化金龙电池工厂",
+     "amount": "总投资1.3亿美元",
+     "stage_judgment": "落地",
+     "evidence": "该工厂于2026年1月27日开工"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "越南金龙电池工厂投产",
+     "source_url": "https://cnevpost.com/2026/12/18/byd-1st-overseas-battery-plant-begins-operations-vietnam/",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "越南",
+     "project": "顺化金龙电池工厂",
+     "amount": "$130 million",
+     "stage_judgment": "扩张",
+     "evidence": "initial annual capacity of 3 GWh"
+    },
+    {
+     "date": "2026-11-23",
+     "title": "招聘：IE Engineer - Chinese Speaking",
+     "source_url": "https://careers-tha.byd.com/jobs/8778870-ie-engineer-chinese-speaking",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "泰国",
+     "project": "泰国 / Rayong (Nikhom Phatthana)",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "design production line layouts…across battery manufacturing operations｜解读：罗勇电池制造产线布局/产能规划+中文要求，指向泰国工厂扩产与本地化制造深化，而非单纯销售。"
+    },
+    {
+     "date": "2026-11-16",
+     "title": "招聘：MES Engineer",
+     "source_url": "https://careers-tha.byd.com/jobs/8745483-mes-engineer",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "泰国",
+     "project": "泰国 / Rayong (Nikhom Phatthana)",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "oversee smart manufacturing systems—including MES, WMS, AS/RS, and AGV｜解读：智能制造系统运维岗出现在罗勇工厂，表明产线自动化/仓储系统进入运营爬坡期。"
+    },
+    {
+     "date": "2026-10-27",
+     "title": "招聘：New Project Manufacturing Engineer - Chinese Speaking",
+     "source_url": "https://careers-tha.byd.com/jobs/8621196-new-project-manufacturing-engineer-chinese-speaking",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "泰国",
+     "project": "泰国 / Rayong",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "manufacturing planning and production line development for new projects｜解读：“新项目”制造规划/产线建设岗是扩产或新车型导入的领先信号，通常早于产能公告。"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "招聘：Safety Coordinator – Chinese Speaking",
+     "source_url": "https://careers-tha.byd.com/jobs/8834525-safety-coordinator-chinese-speaking",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "泰国",
+     "project": "泰国 / Rayong",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "provide Chinese-Thai interpretation…support workplace safety and EHS｜解读：中泰双语EHS岗反映中方管理+泰籍员工混合用工规模扩大，工厂运营本地化加深。"
+    },
+    {
+     "date": "2026-11-20",
+     "title": "招聘：Senior Logistics Specialist – Chinese Speaking",
+     "source_url": "https://careers-tha.byd.com/jobs/8771656-senior-logistics-specialist-chinese-speaking",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "泰国",
+     "project": "泰国 / Rayong",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "supporting overseas manufacturing and KD parts export operations｜解读：区域物流网络+KD件出口职责，指向泰国作为东南亚制造/出口枢纽的供应链布局。"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "招聘：Government Relations Specialist",
+     "source_url": "https://careers-idn.byd.com/jobs/8937832-government-relations-specialist",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "印度尼西亚",
+     "project": "印度尼西亚 / Jakarta",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "monitoring automotive and EV regulations, facilitating government engagement｜解读：政府关系岗通常在建厂/牌照/本地化政策博弈期增设，是印尼业务合规与扩张的前置信号。"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "招聘：Assistant Equipment Engineer (Mandarin Speaker)",
+     "source_url": "https://careers-idn.byd.com/jobs/8834079-assistant-equipment-engineer-mandarin-speaker",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "印度尼西亚",
+     "project": "印度尼西亚 / Subang",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "planning and implementation of equipment technology transformation｜解读：Subang为印尼工厂所在地；中文设备工程师批量招聘指向产线设备导入/改造与量产准备。"
+    },
+    {
+     "date": "2026-12-03",
+     "title": "招聘：Planning Specialist (Mandarin Speaker)",
+     "source_url": "https://careers-idn.byd.com/jobs/8834067-planning-specialist-mandarin-speaker",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "印度尼西亚",
+     "project": "印度尼西亚 / Subang",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "Mengendalikan dan menerbitkan rencana produksi（管控并下达生产计划）｜解读：生产计划/交付/库存控制岗（中印双语JD）表明印尼工厂进入排产与交付管理阶段。"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "招聘：Electrical Engineering and Construction",
+     "source_url": "https://careers-idn.byd.com/jobs/8891796-electrical-engineering-and-construction",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "印度尼西亚",
+     "project": "印度尼西亚 / Jakarta",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "Supervise site electrical works, installation of chargers, transformers｜解读：充电设施电气施工监督岗，指向印尼充电基础设施建设落地，带动本地工程/电力配套需求。"
+    },
+    {
+     "date": "2026-12-16",
+     "title": "招聘：Business Development & Partnerships Manager (BYD Flash Charging)",
+     "source_url": "https://careers-idn.byd.com/jobs/8891809-business-development-partnerships-manager-byd-flash-charging",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "印度尼西亚",
+     "project": "印度尼西亚 / Jakarta",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "expansion and commercialization of the flash charging business｜解读：闪充业务拓展/合作伙伴岗与电气施工岗同批发布，构成充电网络扩张的组合信号。"
+    },
+    {
+     "date": "2026-10-21",
+     "title": "招聘：Senior Legal Counsel in Subang",
+     "source_url": "https://careers-idn.byd.com/jobs/8581131-senior-legal-counsel-in-subang",
+     "source_type": "招聘(官网/ATS)",
+     "signal_type": "招聘",
+     "country": "印度尼西亚",
+     "project": "印度尼西亚 / Subang",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "Identify systemic legal risks in factories; overseas legal risk system｜解读：驻厂高级法务（采购/建设/海关/合资合同）表明印尼工厂进入建设-运营合规密集期。"
+    }
+   ],
+   "subsegment": "动力电池（刀片电池）/整车",
+   "stage4": "扩张期",
+   "intention_index": 99,
+   "intention_parts": {
+    "信号强度(公告加权)": 40,
+    "信号多样性(含招聘)": 25,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "恩捷股份",
+   "code": "002812",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚",
+    "印度尼西亚"
+   ],
+   "basis": "终止马来西亚隔膜项目后参股印尼隔膜项目",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2026-05-23/1225325552.PDF",
+   "stage": "筹备",
+   "stage_reason": "马来西亚项目终止，印尼参股项目处于建设期",
+   "confidence": 0.92,
+   "risk_tags": [
+    "项目终止",
+    "行业竞争",
+    "参股非控股"
+   ],
+   "signals": [
+    {
+     "date": "2026-05-22",
+     "title": "终止马来西亚锂电池隔离膜项目",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2026-05-23/1225325552.PDF",
+     "source_type": "公告",
+     "signal_type": "项目终止",
+     "country": "马来西亚",
+     "project": "马来西亚隔离膜项目",
+     "amount": "原预计约20亿元人民币",
+     "stage_judgment": "筹备",
+     "evidence": "同意终止在马来西亚新设子公司投资建设"
+    },
+    {
+     "date": "2026-08-24",
+     "title": "参股印尼PT INNO隔膜项目关联交易公告",
+     "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?orgId=9900026450&announcementId=1225495664&announcementTime=2026-08-25",
+     "source_type": "公告",
+     "signal_type": "参股投资",
+     "country": "印度尼西亚",
+     "project": "PT INNO PRIMA MATERIAL",
+     "amount": "48,800,000美元",
+     "stage_judgment": "筹备",
+     "evidence": "目前正处于项目建设期"
+    }
+   ],
+   "subsegment": "锂电池隔膜",
+   "stage4": "落地期",
+   "intention_index": 63,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "星源材质",
+   "code": "300568",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚"
+   ],
+   "basis": "马来西亚隔膜项目一期投产",
+   "source_url": "https://epaper.cs.com.cn/zgzqb/html/2025-02/21/nw.D110000zgzqb_20250221_8-B006.htm",
+   "stage": "落地",
+   "stage_reason": "公告募资投向马来西亚项目，后报道一期投产",
+   "confidence": 0.88,
+   "risk_tags": [
+    "产能过剩",
+    "募资变更",
+    "达产周期"
+   ],
+   "signals": [
+    {
+     "date": "2025-02-21",
+     "title": "变更募资用于马来西亚隔膜项目",
+     "source_url": "https://epaper.cs.com.cn/zgzqb/html/2025-02/21/nw.D110000zgzqb_20250221_8-B006.htm",
+     "source_type": "公告",
+     "signal_type": "募资变更",
+     "country": "马来西亚",
+     "project": "马来西亚湿法及涂覆隔膜项目",
+     "amount": "不超过人民币50亿元",
+     "stage_judgment": "落地",
+     "evidence": "项目实施地点：马来西亚槟城州"
+    },
+    {
+     "date": "2025-06-24",
+     "title": "马来西亚工厂一期投产",
+     "source_url": "https://m.gelonghui.com/live?type=AStock&liveId=1947478",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "马来西亚",
+     "project": "马来西亚工厂（一期）",
+     "amount": "总投资接近50亿人民币",
+     "stage_judgment": "落地",
+     "evidence": "星源材质马来西亚工厂投产"
+    }
+   ],
+   "subsegment": "锂电池隔膜",
+   "stage4": "落地期",
+   "intention_index": 76,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 21,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "中伟股份",
+   "code": "300919",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "在印尼布局高冰镍与低冰镍冶炼项目",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2022-07-08/1213982929.PDF",
+   "stage": "落地",
+   "stage_reason": "印尼合资冶炼项目签约并有募资投向印尼基地",
+   "confidence": 0.9,
+   "risk_tags": [
+    "镍价波动",
+    "境外审批",
+    "环保"
+   ],
+   "signals": [
+    {
+     "date": "2022-06-11",
+     "title": "募资投向印尼年产6万金吨高冰镍项目",
+     "source_url": "https://disc.static.szse.cn/disc/disk03/finalpage/2022-06-11/751af4d4-6a36-4f9d-888b-f2d2ed79e063.PDF",
+     "source_type": "公告",
+     "signal_type": "募资投资",
+     "country": "印度尼西亚",
+     "project": "印尼红土镍矿冶炼项目",
+     "amount": "422,767.53万元",
+     "stage_judgment": "落地",
+     "evidence": "印尼基地红土镍矿冶炼年产 6 万金吨"
+    },
+    {
+     "date": "2022-07-08",
+     "title": "印尼年产2.75万吨低冰镍合资协议",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2022-07-08/1213982929.PDF",
+     "source_type": "公告",
+     "signal_type": "合资协议",
+     "country": "印度尼西亚",
+     "project": "纬达贝低冰镍项目",
+     "amount": "约为15,092万美元",
+     "stage_judgment": "落地",
+     "evidence": "在印度尼西亚纬达贝工业园"
+    }
+   ],
+   "subsegment": "三元前驱体/镍冶炼",
+   "stage4": "落地期",
+   "intention_index": 68,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "华友钴业",
+   "code": "603799",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼镍冶炼集群已成型并推进新一体化项目",
+   "source_url": "https://commodity.toyoong.com/nickel/indonesia-huayou-antam-nickel-battery-project-targets-early-2027-groundbreaking/",
+   "stage": "扩张",
+   "stage_reason": "已有华飞等项目，并与Antam推进新项目拟2027年初动工",
+   "confidence": 0.85,
+   "risk_tags": [
+    "硫磺成本",
+    "镍矿配额",
+    "资源国政策"
+   ],
+   "signals": [
+    {
+     "date": "2024-11-12",
+     "title": "Pomalaa镍加工项目融资报道",
+     "source_url": "http://indonesiaminer.com/news/detail/2024-11-12214251-huayou-cobalt-seeks-usd-27bn-for-fordbacked-nickel-plant-in-indonesia",
+     "source_type": "新闻",
+     "signal_type": "项目融资",
+     "country": "印度尼西亚",
+     "project": "Pomalaa HPAL项目",
+     "amount": "estimated at around $3.8bn",
+     "stage_judgment": "扩张",
+     "evidence": "nickel processing facility in Indonesia"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "华友-Antam印尼镍电池项目拟2027年初动工",
+     "source_url": "https://commodity.toyoong.com/nickel/indonesia-huayou-antam-nickel-battery-project-targets-early-2027-groundbreaking/",
+     "source_type": "新闻",
+     "signal_type": "合作推进",
+     "country": "印度尼西亚",
+     "project": "华友-Antam镍电池一体化项目",
+     "amount": "US$7 billion to US$8 billion",
+     "stage_judgment": "扩张",
+     "evidence": "planned to break ground in early 2027"
+    }
+   ],
+   "subsegment": "镍钴冶炼/正极材料",
+   "stage4": "扩张期",
+   "intention_index": 61,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "天齐锂业",
+   "code": "002466",
+   "segment": "锂电/储能电池",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "与沙特工矿部就新能源合作会谈，尚属意向阶段",
+   "source_url": "https://www.tianqilithium.com/infoList.aspx?t=27&id=561",
+   "stage": "意向",
+   "stage_reason": "仅见政府会谈与代表团交流，未见投资公告",
+   "confidence": 0.7,
+   "risk_tags": [
+    "仅意向无投资",
+    "资源政策不确定"
+   ],
+   "signals": [
+    {
+     "date": "2023-09-24",
+     "title": "沙特工矿部部长与天齐总裁会谈",
+     "source_url": "https://www.tianqilithium.com/infoList.aspx?t=27&id=561",
+     "source_type": "新闻",
+     "signal_type": "政府会谈",
+     "country": "沙特阿拉伯",
+     "project": "新能源领域合作",
+     "amount": "未披露",
+     "stage_judgment": "意向",
+     "evidence": "开展新能源领域合作等方面进行了友好交流"
+    },
+    {
+     "date": "2023-09-27",
+     "title": "沙特代表团到访天齐锂业江苏公司",
+     "source_url": "https://www.tianqilithium.com/infoList.aspx?t=27&id=566",
+     "source_type": "新闻",
+     "signal_type": "参观交流",
+     "country": "沙特阿拉伯",
+     "project": "新能源合作交流",
+     "amount": "未披露",
+     "stage_judgment": "意向",
+     "evidence": "沙特阿拉伯代表团到访天齐锂业"
+    }
+   ],
+   "subsegment": "锂资源/锂盐",
+   "stage4": "探索期",
+   "intention_index": 43,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 8,
+    "证据置信度": 7
+   }
+  },
+  {
+   "basis": "收购并改造泰国罗勇工厂，2021年投产，2024年本地生产欧拉好猫纯电车型，具备HEV/PHEV/BEV共线生产能力",
+   "code": "601633",
+   "confidence": 0.95,
+   "countries": [
+    "泰国"
+   ],
+   "name": "长城汽车",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "泰国EV政策变化",
+    "本地化率要求",
+    "汇率波动"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "未披露",
+     "country": "泰国",
+     "date": "2021-06-09",
+     "evidence": "泰国罗勇工厂正式投产",
+     "project": "泰国罗勇工厂",
+     "signal_type": "工厂投产",
+     "source_type": "新闻",
+     "source_url": "https://eastauto.net.cn/pingce/2021/0610/3264.html",
+     "stage_judgment": "落地",
+     "title": "长城汽车泰国罗勇工厂投产，哈弗H6 HEV下线"
+    },
+    {
+     "amount": "未披露",
+     "country": "泰国",
+     "date": "2024-01-12",
+     "evidence": "欧拉好猫首台本地生产的量产车下线仪式",
+     "project": "欧拉好猫本地生产",
+     "signal_type": "本地量产",
+     "source_type": "新闻",
+     "source_url": "https://www.gwm.com.cn/news/3403213.html",
+     "stage_judgment": "扩张",
+     "title": "欧拉好猫在泰国罗勇工厂本地生产量产车下线"
+    }
+   ],
+   "source_url": "https://www.gwm.com.cn/news/3403213.html",
+   "stage": "扩张",
+   "stage_reason": "罗勇工厂已投产多年且实现纯电本地量产，属成熟落地后扩车型阶段",
+   "subsegment": "新能源车整车",
+   "stage4": "扩张期",
+   "intention_index": 63,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 10
+   }
+  },
+  {
+   "basis": "通过宝腾汽车在马来西亚布局，宝腾丹绒马林电动汽车工厂2025年9月启动生产e.MAS 7；注：宝腾股权收购主体为吉利控股，吉利汽车为持股方报道口径，需核对上市公司权益口径",
+   "code": "0175.HK",
+   "confidence": 0.8,
+   "countries": [
+    "马来西亚"
+   ],
+   "name": "吉利汽车",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "股权主体口径需核对",
+    "合资伙伴治理",
+    "马来西亚政策"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "6500万美金（预计，含路特斯交易报道口径）",
+     "country": "马来西亚",
+     "date": "2017-05-24",
+     "evidence": "吉利将收购DRB旗下宝腾汽车49.9%的股份",
+     "project": "收购宝腾汽车股份",
+     "signal_type": "股权收购",
+     "source_type": "新闻",
+     "source_url": "https://www.jiemian.com/article/1828551.html",
+     "stage_judgment": "落地",
+     "title": "吉利签署协议收购宝腾汽车49.9%股份"
+    },
+    {
+     "amount": "8200万林吉特",
+     "country": "马来西亚",
+     "date": "2025-09-04",
+     "evidence": "启动了其电动汽车生产工厂",
+     "project": "丹绒马林电动汽车工厂",
+     "signal_type": "工厂投产",
+     "source_type": "新闻",
+     "source_url": "https://api3.cls.cn/share/article/2135917?os=web&sv=8.4.6&app=CailianpressWeb",
+     "stage_judgment": "落地",
+     "title": "宝腾马来西亚电动汽车工厂启动生产"
+    }
+   ],
+   "source_url": "https://api3.cls.cn/share/article/2135917?os=web&sv=8.4.6&app=CailianpressWeb",
+   "stage": "落地",
+   "stage_reason": "宝腾专用电动车工厂已启动生产并规划扩产至4.5万辆",
+   "subsegment": "新能源车整车",
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "basis": "上汽正大在泰国春武里运营MG工厂，本地生产MG4 ELECTRIC并建有年产5万包电池工厂，累计投资口径300亿泰铢",
+   "code": "600104",
+   "confidence": 0.9,
+   "countries": [
+    "泰国"
+   ],
+   "name": "上汽集团",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "泰国EV3.0/3.5补偿生产要求",
+    "本地零部件比例",
+    "合资治理"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "30 billion baht",
+     "country": "泰国",
+     "date": "2024-05-13",
+     "evidence": "first lot of local production units",
+     "project": "春武里工厂及新能源产业园",
+     "signal_type": "本地量产",
+     "source_type": "新闻",
+     "source_url": "https://www.mgcars.com/en/news/NEW-MG4-ELECTRIC-Readiness-in-Thailand",
+     "stage_judgment": "扩张",
+     "title": "MG泰国新能源产业园运营，MG4本地生产"
+    },
+    {
+     "amount": "未披露",
+     "country": "泰国",
+     "date": "2026-12-10",
+     "evidence": "exceeded 50,000 units by November 2026",
+     "project": "泰国EV本地生产",
+     "signal_type": "产能里程碑",
+     "source_type": "新闻",
+     "source_url": "https://www.globalautoinsight.com/news/saic-motor-cp-completes-ev-production-obligations-thailand",
+     "stage_judgment": "扩张",
+     "title": "上汽正大宣布完成泰国EV激励补偿生产逾5万辆"
+    }
+   ],
+   "source_url": "https://www.mgcars.com/en/news/NEW-MG4-ELECTRIC-Readiness-in-Thailand",
+   "stage": "扩张",
+   "stage_reason": "泰国工厂运营多年，新能源产业园与电池工厂已运营，本地电动车持续生产",
+   "subsegment": "新能源车整车",
+   "stage4": "扩张期",
+   "intention_index": 62,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "basis": "广汽埃安泰国罗勇智能工厂2024年7月竣工投产，年产能5万辆；2026年泰国电池PACK工厂投产补齐本地供应链",
+   "code": "601238",
+   "confidence": 0.92,
+   "countries": [
+    "泰国"
+   ],
+   "name": "广汽集团",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "SKD模式本地化深度",
+    "泰国市场竞争",
+    "产能利用率"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "23亿泰铢",
+     "country": "泰国",
+     "date": "2024-07-17",
+     "evidence": "广汽埃安泰国智能工厂在泰国罗勇府正式竣工投产",
+     "project": "埃安泰国罗勇智能工厂",
+     "signal_type": "工厂投产",
+     "source_type": "新闻",
+     "source_url": "https://www.caixin.com/2024-07-18/102217360.html",
+     "stage_judgment": "落地",
+     "title": "广汽埃安泰国智能工厂竣工投产"
+    },
+    {
+     "amount": "未披露",
+     "country": "泰国",
+     "date": "2026-10-29",
+     "evidence": "广汽首个海外自主PACK工厂正式投产",
+     "project": "广汽因湃泰国工厂",
+     "signal_type": "供应链本地化",
+     "source_type": "新闻",
+     "source_url": "https://www.gacgroup.com/cn/news/detail?baseid=19200",
+     "stage_judgment": "扩张",
+     "title": "广汽因湃泰国电池PACK工厂投产"
+    }
+   ],
+   "source_url": "https://www.caixin.com/2024-07-18/102217360.html",
+   "stage": "扩张",
+   "stage_reason": "整车工厂投产后又落地电池PACK工厂，本地化链条延伸",
+   "subsegment": "新能源车整车",
+   "stage4": "扩张期",
+   "intention_index": 62,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "basis": "泰国罗勇工厂为长安首个海外新能源整车工厂，2025年5月投产，已建成产能10万辆/年，总投资约100亿泰铢",
+   "code": "000625",
+   "confidence": 0.95,
+   "countries": [
+    "泰国"
+   ],
+   "name": "长安汽车",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "产能爬坡",
+    "泰国EV政策",
+    "右舵市场需求"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "未披露",
+     "country": "泰国",
+     "date": "2023-11-08",
+     "evidence": "在泰国举行罗勇工厂奠基仪式",
+     "project": "泰国罗勇工厂",
+     "signal_type": "工厂奠基",
+     "source_type": "新闻",
+     "source_url": "https://www.globalchangan.com/static/clientlibs/changancms/pdf/ChangAn_Marks_Global_Expansion_Milestone_with_Rayong_Factory_cn.pdf",
+     "stage_judgment": "筹备",
+     "title": "长安汽车泰国罗勇工厂奠基"
+    },
+    {
+     "amount": "约100亿泰铢",
+     "country": "泰国",
+     "date": "2025-05-16",
+     "evidence": "长安首个海外新能源整车工厂正式投产",
+     "project": "泰国罗勇工厂",
+     "signal_type": "工厂投产",
+     "source_type": "新闻",
+     "source_url": "https://www.globalchangan.com/static/clientlibs/changancms/pdf/ChangAn_Marks_Global_Expansion_Milestone_with_Rayong_Factory_cn.pdf",
+     "stage_judgment": "落地",
+     "title": "长安汽车罗勇工厂投产"
+    }
+   ],
+   "source_url": "https://www.globalchangan.com/static/clientlibs/changancms/pdf/ChangAn_Marks_Global_Expansion_Milestone_with_Rayong_Factory_cn.pdf",
+   "stage": "落地",
+   "stage_reason": "工厂已正式投产并下线深蓝S05右舵版，后续规划扩至20万辆/年",
+   "subsegment": "新能源车整车",
+   "stage4": "落地期",
+   "intention_index": 59,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 10
+   }
+  },
+  {
+   "basis": "公告拟在泰国投资不超过3亿美元建设汽车零部件生产基地，后续变更部分募集资金投向泰国年产130万套热管理系统项目",
+   "code": "601689",
+   "confidence": 0.9,
+   "countries": [
+    "泰国"
+   ],
+   "name": "拓普集团",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "境外备案审批",
+    "客户订单节奏",
+    "地缘与汇率"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "不超过3亿美元",
+     "country": "泰国",
+     "date": "2025-04-15",
+     "evidence": "拟在泰国投资不超过 3 亿美元",
+     "project": "泰国汽车零部件生产基地",
+     "signal_type": "对外投资公告",
+     "source_type": "公告",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2025-04-16/1223097806.PDF",
+     "stage_judgment": "筹备",
+     "title": "拓普集团公告在泰国投资建设生产基地"
+    },
+    {
+     "amount": "38,000.00万元（拟变更募集资金口径）",
+     "country": "泰国",
+     "date": "2025-06-18",
+     "evidence": "优先建设泰国工厂",
+     "project": "泰国年产130万套热管理系统项目",
+     "signal_type": "募资变更",
+     "source_type": "公告",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2025-06-18/1223900726.PDF",
+     "stage_judgment": "筹备",
+     "title": "变更部分募集资金投向泰国热管理系统项目"
+    }
+   ],
+   "source_url": "http://static.cninfo.com.cn/finalpage/2025-04-16/1223097806.PDF",
+   "stage": "筹备",
+   "stage_reason": "已公告投资并调整募资优先建设泰国工厂，但来源未显示投产",
+   "subsegment": "零部件-底盘/热管理/内饰",
+   "stage4": "落地期",
+   "intention_index": 63,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "basis": "募投项目包括三花泰国换热器生产基地项目，公开互动口径称已在越南、泰国等地建立海外生产基地；泰国项目在来源中归为制冷空调零部件扩产，需与汽车热管理业务区分",
+   "code": "002050",
+   "confidence": 0.75,
+   "countries": [
+    "泰国",
+    "越南"
+   ],
+   "name": "三花智控",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "泰国项目非纯汽车业务",
+    "海外基地产能披露有限"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "10,200.00万元（项目投资总额口径）",
+     "country": "泰国",
+     "date": "2024-09-26",
+     "evidence": "三花泰国换热器生产基地项目",
+     "project": "三花泰国换热器生产基地项目",
+     "signal_type": "募投项目披露",
+     "source_type": "公告",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2024-09-26/1221289653.PDF",
+     "stage_judgment": "筹备",
+     "title": "三花泰国换热器生产基地项目列入募投项目"
+    }
+   ],
+   "source_url": "http://static.cninfo.com.cn/finalpage/2024-09-26/1221289653.PDF",
+   "stage": "落地",
+   "stage_reason": "泰国/越南已有海外生产基地口径，泰国换热器基地为募投扩产项目",
+   "subsegment": "零部件-新能源热管理",
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "basis": "公告向上海银轮投资增资1.5亿元，主要用于在泰国设立全资子公司并建设生产基地，预计2027年达产",
+   "code": "002126",
+   "confidence": 0.92,
+   "countries": [
+    "泰国"
+   ],
+   "name": "银轮股份",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "境内外备案审批",
+    "客户需求不及预期",
+    "海外法规文化差异"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "15,000万元人民币",
+     "country": "泰国",
+     "date": "2025-08-26",
+     "evidence": "主要用于在泰国设立全资子公司",
+     "project": "泰国全资子公司生产基地",
+     "signal_type": "对外投资公告",
+     "source_type": "公告",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-27/1224580480.PDF",
+     "stage_judgment": "筹备",
+     "title": "银轮股份公告增资用于泰国设立全资子公司"
+    },
+    {
+     "amount": "固定资产投资约11,890万元",
+     "country": "泰国",
+     "date": "2025-08-26",
+     "evidence": "投资建设期约 2 年",
+     "project": "MTST生产基地建设",
+     "signal_type": "建设规划",
+     "source_type": "公告",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-27/1224580480.PDF",
+     "stage_judgment": "筹备",
+     "title": "泰国生产基地建设期约2年预计2027年达产"
+    }
+   ],
+   "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-27/1224580480.PDF",
+   "stage": "筹备",
+   "stage_reason": "已公告增资与泰国子公司生产基地建设，建设期约2年，尚未达产",
+   "subsegment": "零部件-热管理",
+   "stage4": "落地期",
+   "intention_index": 63,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "basis": "均胜安全在泰国、印度尼西亚、菲律宾等建有汽车安全系统工厂，并为广汽埃安泰国工厂车型供应方向盘及安全气囊",
+   "code": "600699",
+   "confidence": 0.85,
+   "countries": [
+    "泰国",
+    "印度尼西亚",
+    "菲律宾",
+    "马来西亚"
+   ],
+   "name": "均胜电子",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "东南亚收入占比披露有限",
+    "客户出海节奏",
+    "全球产能整合"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "未披露",
+     "country": "泰国",
+     "date": "2024-04-08",
+     "evidence": "在菲律宾、泰国、马来西亚等东南亚国家",
+     "project": "东南亚产能布局",
+     "signal_type": "业绩说明会披露",
+     "source_type": "新闻",
+     "source_url": "https://www.cls.cn/detail/1640711",
+     "stage_judgment": "落地",
+     "title": "均胜电子称东南亚产能已规划落地"
+    },
+    {
+     "amount": "未披露",
+     "country": "泰国",
+     "date": "2024-07-17",
+     "evidence": "均胜安全为该车型供应了方向盘及安全气囊产品",
+     "project": "第二代AION V方向盘及安全气囊供应",
+     "signal_type": "本地配套供货",
+     "source_type": "新闻",
+     "source_url": "https://auto.gasgoo.com/news/202501/30I70417230C601.shtml",
+     "stage_judgment": "扩张",
+     "title": "均胜安全为埃安泰国工厂车型供应安全产品"
+    }
+   ],
+   "source_url": "https://auto.gasgoo.com/news/202501/30I70417230C601.shtml",
+   "stage": "扩张",
+   "stage_reason": "东南亚产能早已落地，伴随中国车企泰国建厂获得本地配套机会",
+   "subsegment": "零部件-汽车安全/汽车电子",
+   "stage4": "扩张期",
+   "intention_index": 61,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 8
+   }
+  },
+  {
+   "basis": "新增爱柯迪（马来西亚）有限公司为募投项目实施主体，在马来西亚柔佛从事铝合金精密压铸件生产；评级报告称马来西亚铝合金压铸业务2025年11月通过客户验证进入小批量生产",
+   "code": "600933",
+   "confidence": 0.85,
+   "countries": [
+    "马来西亚"
+   ],
+   "name": "爱柯迪",
+   "regions": [
+    "东南亚"
+   ],
+   "risk_tags": [
+    "产能爬坡满产需时间",
+    "贸易政策与汇率",
+    "铝价波动"
+   ],
+   "segment": "新能源车/零部件",
+   "signals": [
+    {
+     "amount": "未披露",
+     "country": "马来西亚",
+     "date": "2025-05-15",
+     "evidence": "新增实施主体“爱柯迪（马来西亚）有限公司”",
+     "project": "马来西亚铝合金精密压铸件生产",
+     "signal_type": "募投项目变更",
+     "source_type": "公告",
+     "source_url": "http://notice.10jqka.com.cn/api/pdf/d66bf829ac28a200.pdf",
+     "stage_judgment": "筹备",
+     "title": "爱柯迪新增马来西亚实施主体及实施地点"
+    },
+    {
+     "amount": "未披露",
+     "country": "马来西亚",
+     "date": "2026-06-24",
+     "evidence": "已于2025年11月通过客户验证",
+     "project": "马来西亚工厂铝合金压铸业务",
+     "signal_type": "客户验证/小批量生产",
+     "source_type": "公告",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2026-06-24/1225382744.PDF",
+     "stage_judgment": "落地",
+     "title": "评级报告披露马来西亚工厂小批量生产"
+    }
+   ],
+   "source_url": "http://notice.10jqka.com.cn/api/pdf/d66bf829ac28a200.pdf",
+   "stage": "落地",
+   "stage_reason": "马来西亚工厂已通过客户验证并进入小批量生产，仍处爬坡阶段",
+   "subsegment": "零部件-铝合金压铸/新能源结构件",
+   "stage4": "落地期",
+   "intention_index": 67,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "钧达股份",
+   "code": "002865",
+   "segment": "光伏/储能",
+   "subsegment": "光伏电池",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "阿曼"
+   ],
+   "basis": "阿曼5GW电池基地曾签土地租赁，后于2026年终止",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225668335.PDF",
+   "stage": "筹备",
+   "stage_reason": "项目未实质建设且已终止，保留为风险样本",
+   "confidence": 0.9,
+   "risk_tags": [
+    "项目终止",
+    "地缘政治",
+    "贸易壁垒"
+   ],
+   "signals": [
+    {
+     "date": "2024-07-25",
+     "title": "董事会通过阿曼5GW高效电池基地议案",
+     "source_url": "https://guba.eastmoney.com/news,002865,1797199498.html",
+     "source_type": "新闻",
+     "signal_type": "投资建厂",
+     "country": "阿曼",
+     "project": "苏哈尔自贸区年产5GW高效电池",
+     "amount": "约2.8亿美元",
+     "stage_judgment": "筹备",
+     "evidence": "计划在阿曼苏哈尔自贸区投资约2.8亿美元"
+    },
+    {
+     "date": "2026-11-13",
+     "title": "公告终止阿曼5GW高效电池生产基地项目",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225668335.PDF",
+     "source_type": "公告",
+     "signal_type": "项目终止",
+     "country": "阿曼",
+     "project": "阿曼5GW高效电池生产基地",
+     "amount": "未动用募资9.63亿港元",
+     "stage_judgment": "筹备",
+     "evidence": "决定终止实施阿曼项目"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 71,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "东方日升",
+   "code": "300118",
+   "segment": "光伏/储能",
+   "subsegment": "光伏电池/组件/储能",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚"
+   ],
+   "basis": "马来西亚3GW电池组件基地投产并签500MW光储合作",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2020-07-18/1208045506.PDF",
+   "stage": "扩张",
+   "stage_reason": "基地已投产且继续签光储项目",
+   "confidence": 0.88,
+   "risk_tags": [
+    "贸易壁垒",
+    "产能利用率"
+   ],
+   "signals": [
+    {
+     "date": "2020-07-17",
+     "title": "公告在马来西亚投资3GW电池组件项目",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2020-07-18/1208045506.PDF",
+     "source_type": "公告",
+     "signal_type": "投资建厂",
+     "country": "马来西亚",
+     "project": "年产3GW高效太阳能电池组件",
+     "amount": "约224,240万元",
+     "stage_judgment": "筹备",
+     "evidence": "拟在马来西亚投资建设年产3GW项目"
+    },
+    {
+     "date": "2022-05-15",
+     "title": "马来西亚基地首条组件产线贯通",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2022-07-15/1214057552.PDF",
+     "source_type": "公告",
+     "signal_type": "投产",
+     "country": "马来西亚",
+     "project": "马来西亚3GW电池及组件基地",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "马来西亚基地首条组件产线正式贯通"
+    },
+    {
+     "date": "2026-04-02",
+     "title": "与Gebeng Energy签马来西亚500MW光储合作备忘录",
+     "source_url": "https://www.solarbeglobal.com/light-storage-project-signing-east-rising-malaysia-re-expands-new-territory/",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "马来西亚",
+     "project": "吉打州CRESS 500MW光伏及配套储能",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "jointly develop CRESS 500MW photovoltaic"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 90,
+   "intention_parts": {
+    "信号强度(公告加权)": 40,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "福斯特",
+   "code": "603806",
+   "segment": "光伏/储能",
+   "subsegment": "光伏封装胶膜",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "越南",
+    "泰国"
+   ],
+   "basis": "越南、泰国各2.5亿平米胶膜项目结项达产",
+   "source_url": "https://stockmc.xueqiu.com/202512/603806_20251216_AK5T.pdf",
+   "stage": "扩张",
+   "stage_reason": "两国胶膜项目均完成设计产能目标",
+   "confidence": 0.92,
+   "risk_tags": [
+    "关税政策",
+    "产能利用率"
+   ],
+   "signals": [
+    {
+     "date": "2025-12-12",
+     "title": "越南2.5亿平米胶膜项目结项",
+     "source_url": "https://stockmc.xueqiu.com/202512/603806_20251216_AK5T.pdf",
+     "source_type": "公告",
+     "signal_type": "投产",
+     "country": "越南",
+     "project": "越南年产2.5亿平米高效电池封装胶膜",
+     "amount": "总投资7,600万美元",
+     "stage_judgment": "落地",
+     "evidence": "已完成设计产能目标，达到预定可使用状态"
+    },
+    {
+     "date": "2025-12-12",
+     "title": "泰国2.5亿平方米胶膜项目结项",
+     "source_url": "https://stockmc.xueqiu.com/202512/603806_20251216_AK5T.pdf",
+     "source_type": "公告",
+     "signal_type": "投产",
+     "country": "泰国",
+     "project": "泰国年产2.5亿平方米高效电池封装胶膜",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "泰国年产2.5亿平方米高效电池封装胶膜项目"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 72,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "信义光能",
+   "code": "00968.HK",
+   "segment": "光伏/储能",
+   "subsegment": "光伏玻璃",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚"
+   ],
+   "basis": "马来西亚马六甲900T/D光伏玻璃线投产",
+   "source_url": "https://www.mida.gov.my/media-release/mida-and-xinyi-energy-smart-partnered-in-supply-chain-programme-to-strengthen-domestic-resilience/",
+   "stage": "落地",
+   "stage_reason": "海外光伏玻璃基地长期运营",
+   "confidence": 0.85,
+   "risk_tags": [
+    "能源成本",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2016-11-16",
+     "title": "马来西亚900T/D光伏玻璃线点火",
+     "source_url": "https://news.solarbe.com/202011/06/332065.html",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "马来西亚",
+     "project": "马六甲900T/D太阳能光伏玻璃生产线",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "第一条900T/D光伏玻璃生产线已成功点火"
+    },
+    {
+     "date": "2022-09-02",
+     "title": "马来西亚投资发展局确认信义在马投资",
+     "source_url": "https://www.mida.gov.my/media-release/mida-and-xinyi-energy-smart-partnered-in-supply-chain-programme-to-strengthen-domestic-resilience/",
+     "source_type": "新闻",
+     "signal_type": "子公司运营",
+     "country": "马来西亚",
+     "project": "马六甲光伏功能玻璃及扩产",
+     "amount": "信义在马投资约21亿令吉",
+     "stage_judgment": "扩张",
+     "evidence": "Xinyi’s investment in Malaysia is approximately RM2.1 billio"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "横店东磁",
+   "code": "002056",
+   "segment": "光伏/储能",
+   "subsegment": "光伏电池/组件",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼NUSA 3.8GW电池产能投产出货",
+   "source_url": "https://www.tmtpost.com/7618049.html",
+   "stage": "落地",
+   "stage_reason": "印尼基地量产并转向非美市场",
+   "confidence": 0.82,
+   "risk_tags": [
+    "贸易壁垒",
+    "关税",
+    "产能利用率"
+   ],
+   "signals": [
+    {
+     "date": "2024-08-01",
+     "title": "印尼NUSA进入大规模生产阶段",
+     "source_url": "https://www.tmtpost.com/7618049.html",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "年产能3.8GW电池片项目",
+     "amount": "总投资2亿美元",
+     "stage_judgment": "落地",
+     "evidence": "2024年8月进入大规模生产阶段"
+    },
+    {
+     "date": "2026-10-27",
+     "title": "印尼基地保持满产转向非美市场",
+     "source_url": "https://solar.ofweek.com/2026-10/ART-260018-12003-30708842.html",
+     "source_type": "新闻",
+     "signal_type": "产能运营",
+     "country": "印度尼西亚",
+     "project": "巴淡岛3.8GW电池加2GW组件",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "印尼基地位于巴淡岛，2024年8月量产"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "中信博",
+   "code": "688408",
+   "segment": "光伏/储能",
+   "subsegment": "光伏跟踪支架",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯",
+    "阿曼"
+   ],
+   "basis": "沙特吉达本地化基地及中东GW级支架订单",
+   "source_url": "https://news.solarbe.com/tag/%E6%94%AF%E6%9E%B6",
+   "stage": "扩张",
+   "stage_reason": "本地产能与多国订单并行",
+   "confidence": 0.8,
+   "risk_tags": [
+    "地缘政治",
+    "物流",
+    "回款"
+   ],
+   "signals": [
+    {
+     "date": "2024-09-01",
+     "title": "沙特5GW光伏支架工厂一期开工",
+     "source_url": "https://news.goalfore.cn/latest/detail/108851.html",
+     "source_type": "新闻",
+     "signal_type": "投资建厂",
+     "country": "沙特阿拉伯",
+     "project": "沙特5吉瓦光伏支架工厂一期",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "一期项目于2024年9月举行开工仪式"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "中标阿曼Al Kamil 500MW光伏项目",
+     "source_url": "https://news.solarbe.com/tag/%E6%94%AF%E6%9E%B6",
+     "source_type": "新闻",
+     "signal_type": "中标",
+     "country": "阿曼",
+     "project": "Al Kamil 500MW大型光伏项目跟踪系统",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "成功中标阿曼Al Kamil 500MW大型光伏项目"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 61,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "福莱特",
+   "code": "601865",
+   "segment": "光伏/储能",
+   "subsegment": "光伏玻璃",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "越南",
+    "印度尼西亚"
+   ],
+   "basis": "越南2000吨/天基地运营，印尼项目筹备",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225663801.PDF",
+   "stage": "扩张",
+   "stage_reason": "越南已投产、印尼观望筹备",
+   "confidence": 0.9,
+   "risk_tags": [
+    "能源成本",
+    "项目延期"
+   ],
+   "signals": [
+    {
+     "date": "2026-11-09",
+     "title": "业绩说明会确认越南基地2000吨/天规模",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225663801.PDF",
+     "source_type": "公告",
+     "signal_type": "产能运营",
+     "country": "越南",
+     "project": "越南光伏玻璃基地",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "海外产能目前维持越南基地2,000吨/天的生产规模"
+    },
+    {
+     "date": "2026-11-09",
+     "title": "印尼光伏玻璃项目仍处观望阶段",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225663801.PDF",
+     "source_type": "公告",
+     "signal_type": "投资筹备",
+     "country": "印度尼西亚",
+     "project": "印尼光伏玻璃项目",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "印尼项目方面，公司目前仍处观望阶段"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 72,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "上能电气",
+   "code": "300827",
+   "segment": "光伏/储能",
+   "subsegment": "光伏逆变器/储能变流器",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "沙特PIF光伏项目逆变器累计供货约6GW",
+   "source_url": "https://m.yicai.com/news/103461494.html",
+   "stage": "落地",
+   "stage_reason": "多期沙特大单签约交付中",
+   "confidence": 0.85,
+   "risk_tags": [
+    "项目延期",
+    "保函",
+    "地缘政治"
+   ],
+   "signals": [
+    {
+     "date": "2024-01-01",
+     "title": "签约沙特PIF4项目供货2.6GW逆变器",
+     "source_url": "https://m.yicai.com/news/103461494.html",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "沙特阿拉伯",
+     "project": "PIF4光伏项目逆变器供货",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "成功签约沙特PIF4项目，为其供货2.6GW"
+    },
+    {
+     "date": "2026-12-23",
+     "title": "沙特PIF六期供货扩至约6GW",
+     "source_url": "https://www.seetao.com/details/287020.html",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "沙特阿拉伯",
+     "project": "比沙、胡迈吉、福里斯光伏项目",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "累计供货规模由2.6GW扩大至约6GW"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "中国能建",
+   "code": "601868",
+   "segment": "光伏/储能",
+   "subsegment": "新能源EPC",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "沙特PIF五期5GW风光EPC合同约27.45亿美元",
+   "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1010/2025101001082.pdf",
+   "stage": "落地",
+   "stage_reason": "EPC合同已签、建设周期明确",
+   "confidence": 0.95,
+   "risk_tags": [
+    "工程延期",
+    "地缘政治",
+    "汇率"
+   ],
+   "signals": [
+    {
+     "date": "2025-10-10",
+     "title": "公告签沙特三项新能源EPC合同",
+     "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1010/2025101001082.pdf",
+     "source_type": "公告",
+     "signal_type": "重大合同",
+     "country": "沙特阿拉伯",
+     "project": "Shaqra/Starah风电及Khulis 2GW光伏EPC",
+     "amount": "约27.45亿美元",
+     "stage_judgment": "落地",
+     "evidence": "total contract amount is approximately USD2.745 billion"
+    },
+    {
+     "date": "2025-10-17",
+     "title": "沙特5GW风光EPC获行业报道确认",
+     "source_url": "https://www.pv-magazine.com/2025/10/17/chinese-pv-industry-brief-energy-china-secures-5-gw-epc-contract-in-saudi-arabia/",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "沙特阿拉伯",
+     "project": "3GW风电和2GW光伏项目",
+     "amount": "27亿美元",
+     "stage_judgment": "落地",
+     "evidence": "signed three EPC contracts worth $2.7 billion"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 77,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 21,
+    "证据置信度": 10
+   }
+  },
+  {
+   "name": "特变电工",
+   "code": "600089",
+   "segment": "光伏/储能",
+   "subsegment": "输变电/新能源装备",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "中标沙特变压器本地化采购约164亿元并拟建厂",
+   "source_url": "https://news.10jqka.com.cn/20261222/c683137791.shtml",
+   "stage": "筹备",
+   "stage_reason": "订单已中标、本地工厂前期设计",
+   "confidence": 0.85,
+   "risk_tags": [
+    "本地化要求",
+    "框架订单执行率"
+   ],
+   "signals": [
+    {
+     "date": "2025-08-30",
+     "title": "中标沙特变压器及电抗器本地化采购",
+     "source_url": "http://uhv-show.cn/news/04",
+     "source_type": "新闻",
+     "signal_type": "中标",
+     "country": "沙特阿拉伯",
+     "project": "超高压、高压变压器及电抗器本地化采购",
+     "amount": "约164亿元",
+     "stage_judgment": "筹备",
+     "evidence": "项目总金额约164亿元人民币"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "沙特项目已匹配9400万美元订单",
+     "source_url": "https://news.10jqka.com.cn/20261222/c683137791.shtml",
+     "source_type": "新闻",
+     "signal_type": "订单执行",
+     "country": "沙特阿拉伯",
+     "project": "沙特本地化采购及建厂",
+     "amount": "已匹配9,400万美元订单",
+     "stage_judgment": "筹备",
+     "evidence": "沙特项目彼时已匹配到9400万美元的具体订单"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 52,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "思源电气",
+   "code": "002028",
+   "segment": "光伏/储能",
+   "subsegment": "输配电/储能设备",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "与沙特Al Sharhan合资建高压GIS工厂",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2026-01-19/1224939076.PDF",
+   "stage": "筹备",
+   "stage_reason": "合资协议已签、工厂建设中",
+   "confidence": 0.85,
+   "risk_tags": [
+    "合资治理",
+    "本地化"
+   ],
+   "signals": [
+    {
+     "date": "2025-03-01",
+     "title": "向沙特电力公司发运132kV移动变电站",
+     "source_url": "https://www.ofweek.com/im/2026-12/ART-201930-8420-30715023.html",
+     "source_type": "新闻",
+     "signal_type": "设备交付",
+     "country": "沙特阿拉伯",
+     "project": "132kV移动变电站",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "2025年3月向SEC发运了一套132kV移动变电站"
+    },
+    {
+     "date": "2026-01-16",
+     "title": "投资者记录确认沙特合资建厂",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2026-01-19/1224939076.PDF",
+     "source_type": "公告",
+     "signal_type": "合资建厂",
+     "country": "沙特阿拉伯",
+     "project": "高压GIS制造工厂",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "公司在沙特合资建厂是应对客户的本地化需求"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 70,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 16,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "金风科技",
+   "code": "002202",
+   "segment": "光伏/储能",
+   "subsegment": "风电整机",
+   "regions": [
+    "东南亚",
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯",
+    "越南"
+   ],
+   "basis": "沙特PIF5 3GW风电供货发运，越南海风交付",
+   "source_url": "https://caifuhao.eastmoney.com/news/20261117111423444531900?from=guba&name=6YeR6aOO56eR5oqA5ZCn&gubaurl=aHR0cDovL2d1YmFmMTAuZWFzdG1vbmV5LmNvbS9saXN0LDAwMjAyLmh0bWw%3d",
+   "stage": "落地",
+   "stage_reason": "GW级订单进入发运交付",
+   "confidence": 0.78,
+   "risk_tags": [
+    "交付延期",
+    "地缘政治"
+   ],
+   "signals": [
+    {
+     "date": "2025-10-01",
+     "title": "签署沙特PIF5 3GW风电项目协议",
+     "source_url": "https://www.szhzxw.cn/129964.html",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "沙特阿拉伯",
+     "project": "PIF5总容量3GW风电项目",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "将为总容量3GW的风电项目提供解决方案"
+    },
+    {
+     "date": "2026-06-01",
+     "title": "向沙特PIF5发运首批主机叶片",
+     "source_url": "https://caifuhao.eastmoney.com/news/20261117111423444531900?from=guba&name=6YeR6aOO56eR5oqA5ZCn&gubaurl=aHR0cDovL2d1YmFmMTAuZWFzdG1vbmV5LmNvbS9saXN0LDAwMjAyLmh0bWw%3d",
+     "source_type": "新闻",
+     "signal_type": "设备交付",
+     "country": "沙特阿拉伯",
+     "project": "PIF5 3GW风电项目首批12台主机",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "向沙特PIF5 3GW风电项目发运首批12台主机"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "明阳智能",
+   "code": "601615",
+   "segment": "光伏/储能",
+   "subsegment": "风电整机/综合能源",
+   "regions": [
+    "东南亚",
+    "中东"
+   ],
+   "countries": [
+    "越南",
+    "沙特阿拉伯"
+   ],
+   "basis": "越南2GW订货及与ACWA Power战略合作",
+   "source_url": "https://finance.eastmoney.com/a/202611273942047996.html",
+   "stage": "落地",
+   "stage_reason": "订单与框架合作并行",
+   "confidence": 0.75,
+   "risk_tags": [
+    "框架协议落地",
+    "项目融资"
+   ],
+   "signals": [
+    {
+     "date": "2025-11-01",
+     "title": "与沙特ACWA Power签战略合作框架",
+     "source_url": "https://q980nyue1egrar.zuripalpitehouse.com/news/20261120/629626.html",
+     "source_type": "新闻",
+     "signal_type": "战略合作",
+     "country": "沙特阿拉伯",
+     "project": "本地化制造+综合能源基地",
+     "amount": "未披露",
+     "stage_judgment": "意向",
+     "evidence": "签署战略合作框架协议"
+    },
+    {
+     "date": "2026-11-27",
+     "title": "越南Vingroup 2GW框架订单推进",
+     "source_url": "https://finance.eastmoney.com/a/202611273942047996.html",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "越南",
+     "project": "Vingroup 2GW风机订货",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "越南Vingroup 2GW框架订单"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "中天科技",
+   "code": "600522",
+   "segment": "光伏/储能",
+   "subsegment": "海缆/电力电缆",
+   "regions": [
+    "东南亚",
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯",
+    "越南",
+    "卡塔尔",
+    "阿联酋"
+   ],
+   "basis": "中东多国海缆中标并拟设沙特子公司",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-01/1224037659.PDF",
+   "stage": "筹备",
+   "stage_reason": "订单落地、沙特子公司筹设",
+   "confidence": 0.92,
+   "risk_tags": [
+    "境外备案",
+    "工程交付"
+   ],
+   "signals": [
+    {
+     "date": "2025-06-30",
+     "title": "公告中标沙特卡塔尔阿联酋及越南海洋项目",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2025-07-01/1224037659.PDF",
+     "source_type": "公告",
+     "signal_type": "中标",
+     "country": "沙特阿拉伯",
+     "project": "沙特、卡塔尔、阿联酋油气及越南海风项目",
+     "amount": "合计约17.22亿元",
+     "stage_judgment": "落地",
+     "evidence": "连续中标沙特阿拉伯、卡塔尔、阿联酋油气项目"
+    },
+    {
+     "date": "2025-08-12",
+     "title": "公告拟在沙特投资设立全资子公司",
+     "source_url": "https://stockmc.xueqiu.com/202508/600522_20250813_WCLK.pdf",
+     "source_type": "公告",
+     "signal_type": "子公司设立",
+     "country": "沙特阿拉伯",
+     "project": "沙特达曼海缆陆缆生产及运维子公司",
+     "amount": "8,000万美元",
+     "stage_judgment": "筹备",
+     "evidence": "在沙特投资设立一家全资子公司"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 63,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "贝特瑞",
+   "code": "920185",
+   "segment": "锂电/储能电池",
+   "subsegment": "锂电负极材料",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼负极工厂一期投产、二期扩至16万吨",
+   "source_url": "https://static.nfnews.com/content/202611/16/c12995517.html",
+   "stage": "扩张",
+   "stage_reason": "二期全面投产",
+   "confidence": 0.88,
+   "risk_tags": [
+    "产能利用率",
+    "原材料价格"
+   ],
+   "signals": [
+    {
+     "date": "2024-08-07",
+     "title": "印尼负极材料工厂正式投产",
+     "source_url": "http://news.cnfol.com/shangyeyaowen/20240813/30868964.shtml",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "肯德尔工业园年产8万吨负极材料一期",
+     "amount": "一期投资4.78亿美元",
+     "stage_judgment": "落地",
+     "evidence": "贝特瑞印尼锂电池负极材料工厂正式投产"
+    },
+    {
+     "date": "2026-11-14",
+     "title": "印尼二期全面投产产能翻番至16万吨",
+     "source_url": "https://static.nfnews.com/content/202611/16/c12995517.html",
+     "source_type": "新闻",
+     "signal_type": "扩产投产",
+     "country": "印度尼西亚",
+     "project": "负极材料工厂二期",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "工厂二期项目已全面投产，年产能翻番至16万吨"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 62,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "龙蟠科技",
+   "code": "603906",
+   "segment": "锂电/储能电池",
+   "subsegment": "磷酸铁锂正极材料",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼磷酸铁锂基地量产并规划三期12万吨",
+   "source_url": "https://xppdf.stcn.com/stock/2026/06/11/d48afe4cd562b16d276021a8d80969be.pdf",
+   "stage": "扩张",
+   "stage_reason": "一期量产、三期筹备，股权结构调整",
+   "confidence": 0.88,
+   "risk_tags": [
+    "股权出售",
+    "贸易规则",
+    "产能爬坡"
+   ],
+   "signals": [
+    {
+     "date": "2026-06-11",
+     "title": "公告投资印尼三期12万吨磷酸铁锂项目",
+     "source_url": "https://xppdf.stcn.com/stock/2026/06/11/d48afe4cd562b16d276021a8d80969be.pdf",
+     "source_type": "公告",
+     "signal_type": "投资建厂",
+     "country": "印度尼西亚",
+     "project": "巴塘年产12万吨磷酸铁锂正极材料",
+     "amount": "约1.6亿美元",
+     "stage_judgment": "筹备",
+     "evidence": "项目总规划建设年产12万吨生产线"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "业绩说明会称印尼基地持续量产出货",
+     "source_url": "https://www.cninfo.com.cn/new/disclosure/detail?plate=sse&orgId=9900030660&stockCode=603906&announcementId=1225716661&announcementTime=2026-12-09 08:00",
+     "source_type": "公告",
+     "signal_type": "产能运营",
+     "country": "印度尼西亚",
+     "project": "海外唯一量产磷酸铁锂基地",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "已在印度尼西亚建立海外唯一量产基地"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 72,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "格林美",
+   "code": "002340",
+   "segment": "锂电/储能电池",
+   "subsegment": "镍钴中间品/前驱体",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼建成15万金吨/年MHP产能",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2026-12-12/1225721418.PDF",
+   "stage": "扩张",
+   "stage_reason": "大规模产能运营并推进一体化联盟",
+   "confidence": 0.92,
+   "risk_tags": [
+    "环保渣库",
+    "雨季停产",
+    "镍价"
+   ],
+   "signals": [
+    {
+     "date": "2025-01-04",
+     "title": "公告与ECOPRO推进印尼一体化正极项目",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2025-01-04/1222224995.PDF",
+     "source_type": "公告",
+     "signal_type": "战略合作",
+     "country": "印度尼西亚",
+     "project": "镍资源—前驱体—正极材料一体化项目",
+     "amount": "未披露",
+     "stage_judgment": "意向",
+     "evidence": "共同推进印度尼西亚一体化正极材料项目"
+    },
+    {
+     "date": "2026-12-11",
+     "title": "公告印尼15万金吨MHP产能检修调负荷",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2026-12-12/1225721418.PDF",
+     "source_type": "公告",
+     "signal_type": "产能运营",
+     "country": "印度尼西亚",
+     "project": "15万金吨/年镍钴中间品产能",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "在印尼主导建成15万金吨/年镍钴中间品产能"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 72,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "璞泰来",
+   "code": "603659",
+   "segment": "锂电/储能电池",
+   "subsegment": "锂电负极材料",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚"
+   ],
+   "basis": "拟投2.97亿美元在马来西亚建5万吨负极基地",
+   "source_url": "https://www.nbd.com.cn/articles/2026-03-11/4288701.html",
+   "stage": "筹备",
+   "stage_reason": "已签框架协议待审批建设",
+   "confidence": 0.85,
+   "risk_tags": [
+    "审批",
+    "建设周期"
+   ],
+   "signals": [
+    {
+     "date": "2026-03-11",
+     "title": "公告拟在马来西亚建5万吨负极项目",
+     "source_url": "https://www.nbd.com.cn/articles/2026-03-11/4288701.html",
+     "source_type": "新闻",
+     "signal_type": "投资建厂",
+     "country": "马来西亚",
+     "project": "吉打州年产5万吨锂离子电池负极材料",
+     "amount": "不超过2.97亿美元",
+     "stage_judgment": "筹备",
+     "evidence": "拟通过境外全资孙公司在马来西亚投资建厂"
+    },
+    {
+     "date": "2026-03-13",
+     "title": "马来西亚项目已签框架性投资协议",
+     "source_url": "https://finance.eastmoney.com/a/202603133670807344.html",
+     "source_type": "新闻",
+     "signal_type": "框架协议",
+     "country": "马来西亚",
+     "project": "年产5万吨负极材料项目",
+     "amount": "约20.51亿元",
+     "stage_judgment": "筹备",
+     "evidence": "拟斥资2.97亿美元在马来西亚建设项目"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 52,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "盛屯矿业",
+   "code": "600711",
+   "segment": "锂电/储能电池",
+   "subsegment": "镍冶炼/高冰镍",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼友山镍业高冰镍投产，另一合资项目终止",
+   "source_url": "https://stockmc.xueqiu.com/202512/600711_20251226_F9C7.pdf",
+   "stage": "落地",
+   "stage_reason": "存量项目投产、增量项目终止",
+   "confidence": 0.8,
+   "risk_tags": [
+    "项目终止",
+    "镍价"
+   ],
+   "signals": [
+    {
+     "date": "2020-09-05",
+     "title": "友山镍业印尼高冰镍项目正式投产",
+     "source_url": "https://m.gelonghui.com/live?type=all&liveId=423467",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "纬达贝年产3.4万吨镍金属量高冰镍",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "年产3.4万吨镍金属量高冰镍项目正式投产"
+    },
+    {
+     "date": "2025-12-26",
+     "title": "公告终止印尼4万吨高冰镍合资项目",
+     "source_url": "https://stockmc.xueqiu.com/202512/600711_20251226_F9C7.pdf",
+     "source_type": "公告",
+     "signal_type": "项目终止",
+     "country": "印度尼西亚",
+     "project": "纬达贝年产4万吨镍金属高冰镍",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "决定不再推进本次对外投资项目"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 75,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "雄韬股份",
+   "code": "002733",
+   "segment": "锂电/储能电池",
+   "subsegment": "铅酸/锂电/储能电池",
+   "regions": [
+    "东南亚",
+    "中东"
+   ],
+   "countries": [
+    "越南",
+    "马来西亚"
+   ],
+   "basis": "越南电池基地运营并设马来西亚服务公司",
+   "source_url": "https://disc.static.szse.cn/disc/disk02/finalpage/2020-04-28/ea9c432b-7061-443b-b57f-9cb55f20368c.PDF",
+   "stage": "扩张",
+   "stage_reason": "越南扩产、马来西亚本地服务",
+   "confidence": 0.85,
+   "risk_tags": [
+    "技术路线",
+    "客户集中"
+   ],
+   "signals": [
+    {
+     "date": "2020-04-28",
+     "title": "公告越南蓄电池及极板项目结项",
+     "source_url": "https://disc.static.szse.cn/disc/disk02/finalpage/2020-04-28/ea9c432b-7061-443b-b57f-9cb55f20368c.PDF",
+     "source_type": "公告",
+     "signal_type": "投产",
+     "country": "越南",
+     "project": "年产120万KVAh蓄电池及极板二厂",
+     "amount": "10,868万元",
+     "stage_judgment": "落地",
+     "evidence": "越南雄韬年产120万KVAh蓄电池新建项目"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "越南工厂扩产并在马来西亚设服务公司",
+     "source_url": "http://news.10jqka.com.cn/20261217/c683003674.shtml",
+     "source_type": "新闻",
+     "signal_type": "扩产",
+     "country": "越南",
+     "project": "越南锂电工厂扩产",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "正推进越南工厂扩产"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 79,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 25,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "鹏辉能源",
+   "code": "300438",
+   "segment": "锂电/储能电池",
+   "subsegment": "储能/动力锂电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "越南",
+    "印度尼西亚",
+    "新加坡"
+   ],
+   "basis": "越南生产基地运营，印尼新加坡设分支机构",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-22/1224536584.PDF",
+   "stage": "落地",
+   "stage_reason": "越南基地稳定运营",
+   "confidence": 0.88,
+   "risk_tags": [
+    "产能利用率",
+    "价格竞争"
+   ],
+   "signals": [
+    {
+     "date": "2024-11-28",
+     "title": "越南工厂稳步投产并新增印尼办事处",
+     "source_url": "https://www.21jingji.com/article/20241128/herald/64380746977ce14b668d6764a9f70a56.html",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "越南",
+     "project": "越南电池工厂",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "越南工厂稳步投产，本土化进度加快"
+    },
+    {
+     "date": "2025-08-22",
+     "title": "半年报确认越南基地及印尼分支机构",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-22/1224536584.PDF",
+     "source_type": "公告",
+     "signal_type": "子公司运营",
+     "country": "印度尼西亚",
+     "project": "印尼海外分支机构",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "在新加坡、印度尼西亚等市场设立海外分支机构"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 76,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 21,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "瑞浦兰钧",
+   "code": "00666.HK",
+   "segment": "锂电/储能电池",
+   "subsegment": "动力/储能锂电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼制造基地规划8GWh并签商用车电池合作",
+   "source_url": "http://www.finvision.cn/cygs/66835.html",
+   "stage": "筹备",
+   "stage_reason": "合作备忘录签约、基地待建成",
+   "confidence": 0.75,
+   "risk_tags": [
+    "本地化率",
+    "项目进度"
+   ],
+   "signals": [
+    {
+     "date": "2025-05-29",
+     "title": "与Bakrie签印尼商用车电池合作备忘录",
+     "source_url": "http://www.finvision.cn/cygs/66835.html",
+     "source_type": "新闻",
+     "signal_type": "战略合作",
+     "country": "印度尼西亚",
+     "project": "3000辆电动公交车和卡车动力电池",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "正式签署商用车电池系统战略合作备忘录"
+    },
+    {
+     "date": "2026-11-11",
+     "title": "公司资料披露印尼基地一期规划8GWh",
+     "source_url": "https://cn.reptbattero.com/wp-content/uploads/2026/11/瑞浦兰钧-乘用车动力电池解决方案.pdf",
+     "source_type": "新闻",
+     "signal_type": "投资建厂",
+     "country": "印度尼西亚",
+     "project": "印尼基地一期年产8GWh",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "印尼基地（一期规划年产8GWh产能）"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 52,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "科达利",
+   "code": "002850",
+   "segment": "锂电/储能电池",
+   "subsegment": "锂电池精密结构件",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "泰国"
+   ],
+   "basis": "泰国新能源锂电池结构件一期项目及子公司注册",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-29/1224612840.PDF",
+   "stage": "筹备",
+   "stage_reason": "子公司已注册、项目建设期24个月",
+   "confidence": 0.95,
+   "risk_tags": [
+    "审批",
+    "客户导入"
+   ],
+   "signals": [
+    {
+     "date": "2025-08-29",
+     "title": "公告马来西亚项目变更为泰国结构件项目",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2025-08-29/1224612840.PDF",
+     "source_type": "公告",
+     "signal_type": "投资建厂",
+     "country": "泰国",
+     "project": "罗勇府新能源锂电池精密结构件一期",
+     "amount": "不超过2.1亿元",
+     "stage_judgment": "筹备",
+     "evidence": "变更为投资建设泰国新能源锂电池精密结构件项目"
+    },
+    {
+     "date": "2025-10-18",
+     "title": "公告泰国子公司完成工商注册",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2025-10-18/1224717499.PDF",
+     "source_type": "公告",
+     "signal_type": "子公司设立",
+     "country": "泰国",
+     "project": "KEDALI (THAILAND) CO., LTD.",
+     "amount": "注册资本500万泰铢",
+     "stage_judgment": "筹备",
+     "evidence": "完成了泰国科达利的相关工商注册登记手续"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 64,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 10
+   }
+  },
+  {
+   "name": "中科电气",
+   "code": "300035",
+   "segment": "锂电/储能电池",
+   "subsegment": "锂电负极材料",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "阿曼"
+   ],
+   "basis": "阿曼20万吨负极一体化基地分期建设",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-05/1223766110.PDF",
+   "stage": "筹备",
+   "stage_reason": "一期建设启动、预计2027年投产",
+   "confidence": 0.92,
+   "risk_tags": [
+    "大额资本开支",
+    "地缘政治",
+    "客户导入"
+   ],
+   "signals": [
+    {
+     "date": "2025-06-04",
+     "title": "董事会通过阿曼20万吨负极基地议案",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2025-06-05/1223766110.PDF",
+     "source_type": "公告",
+     "signal_type": "投资建厂",
+     "country": "阿曼",
+     "project": "年产20万吨锂离子电池负极材料一体化基地",
+     "amount": "不超过80亿元",
+     "stage_judgment": "筹备",
+     "evidence": "投资设立阿曼项目公司实施基地项目"
+    },
+    {
+     "date": "2026-12-22",
+     "title": "阿曼一期机电安装总包中标",
+     "source_url": "https://www.seetao.com/details/287510.html",
+     "source_type": "新闻",
+     "signal_type": "工程中标",
+     "country": "阿曼",
+     "project": "苏哈尔自由区负极材料项目一期",
+     "amount": "约10亿美元（官方口径）",
+     "stage_judgment": "筹备",
+     "evidence": "中标中科星城阿曼负极材料项目一期机电安装"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 71,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "天能股份",
+   "code": "688819",
+   "segment": "锂电/储能电池",
+   "subsegment": "铅蓄/锂电/储能电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "越南",
+    "印度尼西亚"
+   ],
+   "basis": "越南首个海外基地下线并扩至两家工厂",
+   "source_url": "http://m.fangchejian.com/Public/Uploads/uploadfile/files/20250619/tiannengdianchijituangufenyouxiangongsi2024niankechixufazhanbaogao.pdf",
+   "stage": "扩张",
+   "stage_reason": "越南工厂满负荷或爬坡",
+   "confidence": 0.78,
+   "risk_tags": [
+    "铅酸需求",
+    "原材料价格"
+   ],
+   "signals": [
+    {
+     "date": "2024-04-01",
+     "title": "越南基地新能源电池正式下线",
+     "source_url": "http://m.fangchejian.com/Public/Uploads/uploadfile/files/20250619/tiannengdianchijituangufenyouxiangongsi2024niankechixufazhanbaogao.pdf",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "越南",
+     "project": "越南新能源电池生产基地",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "越南基地新能源电池正式下线"
+    },
+    {
+     "date": "2026-08-27",
+     "title": "越南两家工厂收入及产能爬坡披露",
+     "source_url": "https://www.xueqiu.com/9621865447/407984927",
+     "source_type": "新闻",
+     "signal_type": "产能运营",
+     "country": "越南",
+     "project": "越南2家电池工厂",
+     "amount": "上半年收入1.6亿元",
+     "stage_judgment": "扩张",
+     "evidence": "越南（2家工厂收入1.6亿元，产能满负荷或爬坡）"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 61,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "豪鹏科技",
+   "code": "001283",
+   "segment": "锂电/储能电池",
+   "subsegment": "锂离子电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "越南"
+   ],
+   "basis": "越南PACK批量出货并投建第二基地电芯产能",
+   "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225200103.PDF",
+   "stage": "扩张",
+   "stage_reason": "一基地出货、二基地投资",
+   "confidence": 0.92,
+   "risk_tags": [
+    "客户集中",
+    "审批"
+   ],
+   "signals": [
+    {
+     "date": "2026-04-28",
+     "title": "公告向越南下属子公司投资不超过7.6亿元",
+     "source_url": "https://static.cninfo.com.cn/finalpage/2026-04-28/1225200103.PDF",
+     "source_type": "公告",
+     "signal_type": "投资建厂",
+     "country": "越南",
+     "project": "越南精创锂离子电池生产基地",
+     "amount": "不超过7.60亿元",
+     "stage_judgment": "筹备",
+     "evidence": "越南精创系公司境外生产基地"
+    },
+    {
+     "date": "2026-08-26",
+     "title": "投资者记录称越南一基地PACK批量出货",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2026-08-26/1225514385.PDF",
+     "source_type": "公告",
+     "signal_type": "投产出货",
+     "country": "越南",
+     "project": "越南第一基地PACK及第二基地电芯",
+     "amount": "第二基地不超过7.60亿元",
+     "stage_judgment": "扩张",
+     "evidence": "第一个越南基地已实现PACK批量出货"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 72,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "珠海冠宇",
+   "code": "688772",
+   "segment": "锂电/储能电池",
+   "subsegment": "消费/动力锂电池",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚"
+   ],
+   "basis": "马来西亚电池新能源项目奠基建设",
+   "source_url": "https://www.cosmx.com/html/2025/company_0228/141.html",
+   "stage": "筹备",
+   "stage_reason": "已奠基、计划投产时间待确认",
+   "confidence": 0.82,
+   "risk_tags": [
+    "消费电子需求",
+    "建设延期"
+   ],
+   "signals": [
+    {
+     "date": "2024-07-08",
+     "title": "公告拟投20亿元建马来西亚电池项目",
+     "source_url": "https://www.cls.cn/detail/1727139",
+     "source_type": "新闻",
+     "signal_type": "投资建厂",
+     "country": "马来西亚",
+     "project": "马来西亚冠宇电池新能源项目",
+     "amount": "不超过20亿元",
+     "stage_judgment": "筹备",
+     "evidence": "拟投资建设马来西亚冠宇电池新能源项目"
+    },
+    {
+     "date": "2025-01-21",
+     "title": "马来西亚新能源项目正式奠基",
+     "source_url": "https://www.cosmx.com/html/2025/company_0228/141.html",
+     "source_type": "新闻",
+     "signal_type": "开工建设",
+     "country": "马来西亚",
+     "project": "2条电芯线与3条电池包线",
+     "amount": "约20亿元",
+     "stage_judgment": "筹备",
+     "evidence": "冠宇马来西亚新能源项目于2025年1月21日正式奠基"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 52,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "小鹏汽车",
+   "code": "09868.HK",
+   "segment": "新能源车/零部件",
+   "subsegment": "新能源车整车",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼首个海外生产基地投产交付X9",
+   "source_url": "https://www.automotiveworld.com/news-releases/xpeng-launches-global-localization-strategy-in-indonesia-with-first-locally-produced-x9-delivery/",
+   "stage": "落地",
+   "stage_reason": "本地组装量产交付",
+   "confidence": 0.85,
+   "risk_tags": [
+    "本地化率",
+    "销量爬坡"
+   ],
+   "signals": [
+    {
+     "date": "2025-07-01",
+     "title": "印尼本地生产首台X9下线",
+     "source_url": "https://www.automotiveworld.com/news-releases/xpeng-launches-global-localization-strategy-in-indonesia-with-first-locally-produced-x9-delivery/",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "普哇加达X9本地组装",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "first locally produced XPENG X9 rolled off"
+    },
+    {
+     "date": "2025-07-24",
+     "title": "首台印尼本地化生产X9交付",
+     "source_url": "https://cloud.tencent.com/developer/news/2798013",
+     "source_type": "新闻",
+     "signal_type": "交付",
+     "country": "印度尼西亚",
+     "project": "印尼海外智造基地",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "首个海外智造基地已经正式投产"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "奇瑞汽车",
+   "code": "09973.HK",
+   "segment": "新能源车/零部件",
+   "subsegment": "新能源车整车",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚",
+    "越南",
+    "马来西亚",
+    "泰国"
+   ],
+   "basis": "印尼CKD组装、越南合资工厂投产",
+   "source_url": "https://autonews.gasgoo.com/articles/market-industry/70023373",
+   "stage": "扩张",
+   "stage_reason": "多国本地组装与合资建厂",
+   "confidence": 0.78,
+   "risk_tags": [
+    "本地化率",
+    "合资治理"
+   ],
+   "signals": [
+    {
+     "date": "2023-03-21",
+     "title": "印尼OMODA 5 CKD生产启动",
+     "source_url": "https://autonews.gasgoo.com/articles/market-industry/70023373",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "OMODA 5 CKD组装",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "production commencement of the CKD kit"
+    },
+    {
+     "date": "2026-11-29",
+     "title": "越南Omoda & Jaecoo合资工厂投产",
+     "source_url": "https://upside.pandobit.com/en/news/2026/11/bangkok-post-vietnam-china-jv-launches-automobile-factory-starts-building-chip-2643221/",
+     "source_type": "新闻",
+     "signal_type": "合资投产",
+     "country": "越南",
+     "project": "兴安省汽车工厂一二期12万辆/年",
+     "amount": "3.19亿美元",
+     "stage_judgment": "扩张",
+     "evidence": "launched an automobile plant"
+    }
+   ],
+   "stage4": "扩张期",
+   "intention_index": 61,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 25,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "赛力斯",
+   "code": "601127",
+   "segment": "新能源车/零部件",
+   "subsegment": "新能源车整车",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼整车工厂建成投产辐射东盟",
+   "source_url": "https://news.pedaily.cn/20250529/108080.shtml",
+   "stage": "落地",
+   "stage_reason": "印尼工厂长期运营",
+   "confidence": 0.82,
+   "risk_tags": [
+    "车型结构",
+    "本地销量"
+   ],
+   "signals": [
+    {
+     "date": "2018-01-01",
+     "title": "印尼四大工艺整车工厂建成投产",
+     "source_url": "https://news.pedaily.cn/20250529/108080.shtml",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "万丹省整车制造工厂",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "在印度尼西亚建成投产了汽车制造工厂"
+    },
+    {
+     "date": "2026-11-19",
+     "title": "印尼工厂本地人才与新能源培训推进",
+     "source_url": "http://www.cq.gov.cn/ywdt/jrcq/202611/t20261119_16436316.html",
+     "source_type": "新闻",
+     "signal_type": "本地化运营",
+     "country": "印度尼西亚",
+     "project": "赛力斯印尼整车工厂",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "位于印度尼西亚万丹省西冷市的赛力斯整车工厂"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "宇通客车",
+   "code": "600066",
+   "segment": "新能源车/零部件",
+   "subsegment": "新能源客车",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "沙特阿拉伯"
+   ],
+   "basis": "近200辆纯电动客车投运沙特红海地区",
+   "source_url": "https://m.chinabuses.org/news/14208.html",
+   "stage": "落地",
+   "stage_reason": "批量交付投运",
+   "confidence": 0.8,
+   "risk_tags": [
+    "高温适应",
+    "售后服务"
+   ],
+   "signals": [
+    {
+     "date": "2023-01-01",
+     "title": "首辆宇通纯电动公交在沙特吉达运营",
+     "source_url": "https://pdf.dfcfw.com/pdf/H3_AP202401081616759925_1.pdf?1704702666000.pdf",
+     "source_type": "新闻",
+     "signal_type": "投运",
+     "country": "沙特阿拉伯",
+     "project": "吉达电动公交",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "沙特首辆电动公交车在吉达正式运营"
+    },
+    {
+     "date": "2025-12-19",
+     "title": "近200辆纯电动客车首批90辆投运红海地区",
+     "source_url": "https://chejiahao.m.autohome.com.cn/share/info/24828636",
+     "source_type": "新闻",
+     "signal_type": "重大合同交付",
+     "country": "沙特阿拉伯",
+     "project": "红海地区近200辆纯电动客车",
+     "amount": "未披露",
+     "stage_judgment": "扩张",
+     "evidence": "首批90辆正式投运沙特红海地区"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "零跑汽车",
+   "code": "09863.HK",
+   "segment": "新能源车/零部件",
+   "subsegment": "新能源车整车",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚"
+   ],
+   "basis": "通过Stellantis在马来西亚本地组装C10/B10",
+   "source_url": "https://paultan.org/cn/topics/cars/leapmotor/page/2/",
+   "stage": "落地",
+   "stage_reason": "本地组装已展开",
+   "confidence": 0.75,
+   "risk_tags": [
+    "合作方主导",
+    "本地化率"
+   ],
+   "signals": [
+    {
+     "date": "2025-01-01",
+     "title": "与Stellantis签马来西亚CKD合作协议",
+     "source_url": "https://paultan.org/cn/topics/cars/leapmotor/page/2/",
+     "source_type": "新闻",
+     "signal_type": "合资组装",
+     "country": "马来西亚",
+     "project": "吉打州Gurun工厂C10本地组装",
+     "amount": "初期约500万欧元",
+     "stage_judgment": "筹备",
+     "evidence": "双方将在大马开启本地组装（CKD）计划"
+    },
+    {
+     "date": "2026-06-04",
+     "title": "马来西亚C10本地组装投产",
+     "source_url": "https://www.xueqiu.com/1165337547/393344223",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "马来西亚",
+     "project": "莪仑工厂零跑C10 CKD",
+     "amount": "总投533万欧元",
+     "stage_judgment": "落地",
+     "evidence": "启动零跑CKD本地组装，首款C10已投产"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "江淮汽车",
+   "code": "600418",
+   "segment": "新能源车/零部件",
+   "subsegment": "新能源车整车",
+   "regions": [
+    "东南亚",
+    "中东"
+   ],
+   "countries": [
+    "越南",
+    "阿联酋",
+    "沙特阿拉伯"
+   ],
+   "basis": "越南合资KD基地及中东大额订单",
+   "source_url": "https://www.evchanye.com/2023/1114/10788.shtml",
+   "stage": "落地",
+   "stage_reason": "越南合资生产、中东订单交付",
+   "confidence": 0.72,
+   "risk_tags": [
+    "订单持续性",
+    "本地化深度"
+   ],
+   "signals": [
+    {
+     "date": "2022-09-01",
+     "title": "与阿联酋伙伴签5000辆乘用车订单",
+     "source_url": "https://www.evchanye.com/2023/1114/10788.shtml",
+     "source_type": "新闻",
+     "signal_type": "重大合同",
+     "country": "阿联酋",
+     "project": "5000辆乘用车订单",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "举行了5000辆乘用车订单签约仪式"
+    },
+    {
+     "date": "2023-11-14",
+     "title": "越南合资公司发展为东南亚生产基地",
+     "source_url": "https://www.evchanye.com/2023/1114/10788.shtml",
+     "source_type": "新闻",
+     "signal_type": "合资建厂",
+     "country": "越南",
+     "project": "越南江淮汽车股份公司",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "将其发展成为东南亚生产基地"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 56,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 7
+   }
+  },
+  {
+   "name": "蔚来",
+   "code": "09866.HK",
+   "segment": "新能源车/零部件",
+   "subsegment": "新能源车整车",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "阿联酋"
+   ],
+   "basis": "阿布扎比CYVN战略投资及阿联酋门店交付",
+   "source_url": "https://www.caixin.com/2023-12-19/102147347.html?sourceEntityId=102204309",
+   "stage": "落地",
+   "stage_reason": "中东资本入股与本地销售并行",
+   "confidence": 0.8,
+   "risk_tags": [
+    "销量规模",
+    "充电换电网络"
+   ],
+   "signals": [
+    {
+     "date": "2023-12-18",
+     "title": "公告获CYVN约22亿美元战略投资",
+     "source_url": "https://www.caixin.com/2023-12-19/102147347.html?sourceEntityId=102204309",
+     "source_type": "新闻",
+     "signal_type": "战略投资",
+     "country": "阿联酋",
+     "project": "CYVN股份认购",
+     "amount": "约22亿美元",
+     "stage_judgment": "落地",
+     "evidence": "以现金形式向蔚来汽车战略投资约22亿美元"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "阿布扎比门店累计交付约300辆",
+     "source_url": "https://www.jiemian.com/article/15324444.html",
+     "source_type": "新闻",
+     "signal_type": "本地销售",
+     "country": "阿联酋",
+     "project": "阿布扎比蔚来门店",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "这家店累计交付汽车已经达到300辆"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "理想汽车",
+   "code": "02015.HK",
+   "segment": "新能源车/零部件",
+   "subsegment": "新能源车整车",
+   "regions": [
+    "中东"
+   ],
+   "countries": [
+    "阿联酋",
+    "沙特阿拉伯"
+   ],
+   "basis": "签约阿联酋沙特经销商并在迪拜上市开店",
+   "source_url": "https://www.itiger.com/news/2664385469",
+   "stage": "落地",
+   "stage_reason": "中东首店与车型上市",
+   "confidence": 0.75,
+   "risk_tags": [
+    "经销模式",
+    "本地销量"
+   ],
+   "signals": [
+    {
+     "date": "2026-04-25",
+     "title": "与阿联酋及沙特经销商签合作协议",
+     "source_url": "https://www.itiger.com/news/2664385469",
+     "source_type": "新闻",
+     "signal_type": "渠道合作",
+     "country": "阿联酋",
+     "project": "Al Fahim及沙特经销商合作",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "正式进军中东市场"
+    },
+    {
+     "date": "2026-09-04",
+     "title": "理想L9中东版在迪拜发布",
+     "source_url": "https://www.itiger.com/news/2664385469",
+     "source_type": "新闻",
+     "signal_type": "产品上市",
+     "country": "阿联酋",
+     "project": "迪拜理想L9中东版",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "在阿联酋迪拜正式发布"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  },
+  {
+   "name": "瑞可达",
+   "code": "688800",
+   "segment": "新能源车/零部件",
+   "subsegment": "零部件-新能源连接器",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "泰国"
+   ],
+   "basis": "购置土地新建泰国工厂并推进泰国瑞创",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2026-08-25/1225500372.PDF",
+   "stage": "筹备",
+   "stage_reason": "泰国基地筹建规划中",
+   "confidence": 0.88,
+   "risk_tags": [
+    "建设延期",
+    "折旧压力"
+   ],
+   "signals": [
+    {
+     "date": "2026-05-07",
+     "title": "投资者记录披露购地新建泰国工厂",
+     "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202605121822210478_1.pdf",
+     "source_type": "公告",
+     "signal_type": "投资建厂",
+     "country": "泰国",
+     "project": "泰国连接器生产基地",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "购置土地新建泰国和摩洛哥工厂"
+    },
+    {
+     "date": "2026-08-24",
+     "title": "公告泰国生产基地筹建规划推进",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2026-08-25/1225500372.PDF",
+     "source_type": "公告",
+     "signal_type": "筹建进展",
+     "country": "泰国",
+     "project": "泰国生产基地及泰国瑞创",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "海外有序开展泰国和摩洛哥生产基地的筹建规划"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 63,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "新泉股份",
+   "code": "603179",
+   "segment": "新能源车/零部件",
+   "subsegment": "零部件-汽车饰件",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "马来西亚"
+   ],
+   "basis": "投资4200万美元设立马来西亚子公司",
+   "source_url": "https://xppdf.stcn.com/stock/2026/04/03/5ab17a50e8db12a43a9f2c2b76c51001.pdf",
+   "stage": "筹备",
+   "stage_reason": "子公司已注册、产能待建",
+   "confidence": 0.95,
+   "risk_tags": [
+    "客户订单",
+    "审批"
+   ],
+   "signals": [
+    {
+     "date": "2026-02-04",
+     "title": "董事会通过马来西亚设立子公司议案",
+     "source_url": "https://finance.eastmoney.com/a/202602043641671242.html",
+     "source_type": "新闻",
+     "signal_type": "子公司设立",
+     "country": "马来西亚",
+     "project": "马来西亚汽车零部件子公司",
+     "amount": "4,200万美元",
+     "stage_judgment": "筹备",
+     "evidence": "在马来西亚投资设立下属子公司"
+    },
+    {
+     "date": "2026-04-02",
+     "title": "公告马来西亚子公司完成注册登记",
+     "source_url": "https://xppdf.stcn.com/stock/2026/04/03/5ab17a50e8db12a43a9f2c2b76c51001.pdf",
+     "source_type": "公告",
+     "signal_type": "子公司设立",
+     "country": "马来西亚",
+     "project": "XINQUAN MALAYSIA AUTOMOTIVE TRIM SYSTEMS",
+     "amount": "4,200万美元",
+     "stage_judgment": "筹备",
+     "evidence": "完成了相应的注册登记手续"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 72,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 16,
+    "证据置信度": 10
+   }
+  },
+  {
+   "name": "嵘泰股份",
+   "code": "605133",
+   "segment": "新能源车/零部件",
+   "subsegment": "零部件-铝合金压铸",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "泰国"
+   ],
+   "basis": "泰国设立公司投资建设压铸生产基地",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2024-04-10/1219553302.PDF",
+   "stage": "筹备",
+   "stage_reason": "公告投资后进展披露有限",
+   "confidence": 0.9,
+   "risk_tags": [
+    "审批",
+    "客户导入"
+   ],
+   "signals": [
+    {
+     "date": "2024-04-09",
+     "title": "公告拟在泰国设立公司建生产基地",
+     "source_url": "https://www.cls.cn/detail/1641860",
+     "source_type": "新闻",
+     "signal_type": "投资建厂",
+     "country": "泰国",
+     "project": "泰国汽车零部件生产基地",
+     "amount": "不超过4亿元",
+     "stage_judgment": "筹备",
+     "evidence": "拟共同在泰国设立公司并投资建设生产基地"
+    },
+    {
+     "date": "2024-04-10",
+     "title": "公告披露泰国基地投资总额与选址",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2024-04-10/1219553302.PDF",
+     "source_type": "公告",
+     "signal_type": "投资建厂",
+     "country": "泰国",
+     "project": "北柳府Gateway City工业园区",
+     "amount": "不超过4亿元",
+     "stage_judgment": "筹备",
+     "evidence": "计划投资金额不超过人民币4亿元"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 71,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "华阳集团",
+   "code": "002906",
+   "segment": "新能源车/零部件",
+   "subsegment": "零部件-汽车电子/精密压铸",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "泰国"
+   ],
+   "basis": "泰国工业园开工，压铸业务预计投产",
+   "source_url": "http://static.cninfo.com.cn/finalpage/2026-08-20/1225482247.PDF",
+   "stage": "筹备",
+   "stage_reason": "泰国基地建设按计划推进",
+   "confidence": 0.9,
+   "risk_tags": [
+    "投产延期",
+    "订单匹配"
+   ],
+   "signals": [
+    {
+     "date": "2026-03-31",
+     "title": "泰国购地自建厂房同步启动",
+     "source_url": "https://news.10jqka.com.cn/20260401/c675677375.shtml",
+     "source_type": "新闻",
+     "signal_type": "投资建厂",
+     "country": "泰国",
+     "project": "泰国生产制造基地",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "在泰国购地自建厂房同步启动"
+    },
+    {
+     "date": "2026-08-20",
+     "title": "半年报称泰国工业园已开工建设",
+     "source_url": "http://static.cninfo.com.cn/finalpage/2026-08-20/1225482247.PDF",
+     "source_type": "公告",
+     "signal_type": "开工建设",
+     "country": "泰国",
+     "project": "华阳泰国工业园压铸业务",
+     "amount": "未披露",
+     "stage_judgment": "筹备",
+     "evidence": "华阳泰国工业园已开工建设"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 71,
+   "intention_parts": {
+    "信号强度(公告加权)": 30,
+    "信号多样性(含招聘)": 16,
+    "阶段进展": 16,
+    "证据置信度": 9
+   }
+  },
+  {
+   "name": "德赛西威",
+   "code": "002920",
+   "segment": "新能源车/零部件",
+   "subsegment": "零部件-智能座舱/智驾",
+   "regions": [
+    "东南亚"
+   ],
+   "countries": [
+    "印度尼西亚"
+   ],
+   "basis": "印尼地区2025年5月开始贡献产能",
+   "source_url": "https://finance.eastmoney.com/a/202601073611804373.html",
+   "stage": "落地",
+   "stage_reason": "印尼产能已投产贡献",
+   "confidence": 0.75,
+   "risk_tags": [
+    "产能规模未披露",
+    "客户集中"
+   ],
+   "signals": [
+    {
+     "date": "2025-05-01",
+     "title": "印尼地区开始贡献产能",
+     "source_url": "https://m.gelonghui.com/live?type=AStock&liveId=2017781",
+     "source_type": "新闻",
+     "signal_type": "投产",
+     "country": "印度尼西亚",
+     "project": "印尼智能汽车零部件产能",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "2025年5月，公司在印尼地区开始贡献产能"
+    },
+    {
+     "date": "2026-01-07",
+     "title": "印尼工厂投产贡献产能再获确认",
+     "source_url": "https://finance.eastmoney.com/a/202601073611804373.html",
+     "source_type": "新闻",
+     "signal_type": "产能运营",
+     "country": "印度尼西亚",
+     "project": "印尼工厂",
+     "amount": "未披露",
+     "stage_judgment": "落地",
+     "evidence": "印尼工厂2025年5月投产贡献产能"
+    }
+   ],
+   "stage4": "落地期",
+   "intention_index": 57,
+   "intention_parts": {
+    "信号强度(公告加权)": 20,
+    "信号多样性(含招聘)": 8,
+    "阶段进展": 21,
+    "证据置信度": 8
+   }
+  }
+ ],
+ "backtest": {
+  "summary": {
+   "n_cases": 10,
+   "hits": 8,
+   "hit_rate": 0.8,
+   "lead_days_exact_n": 7,
+   "lead_days_values_sorted": [
+    230,
+    240,
+    252,
+    631,
+    665,
+    850,
+    1171
+   ],
+   "lead_days_mean": 577,
+   "lead_days_median": 631,
+   "lead_days_min": 230,
+   "lead_days_max": 1171,
+   "note": "提前量=最早有效且日期精确到日的信号距T天数；BYD印尼仅月份精度、2个未命中无有效信号，均不计入。CATL框架信号拉长均值，中位数更稳健。"
+  },
+  "ablation": {
+   "all_signals": {
+    "hits": 8,
+    "total": 10,
+    "hit_rate": 0.8
+   },
+   "remove_news_media": {
+    "hits": 5,
+    "total": 10,
+    "hit_rate": 0.5
+   },
+   "company_announcement_only": {
+    "hits": 3,
+    "total": 10,
+    "hit_rate": 0.3
+   },
+   "remove_government": {
+    "hits": 8,
+    "total": 10,
+    "hit_rate": 0.8
+   }
+  },
+  "cases": [
+   {
+    "company": "Great Wall Motor (GWM)",
+    "country": "Thailand",
+    "milestone": "Rayong plant inaugurated, first HAVAL H6 Hybrid rolled off line",
+    "T": "2021-06-09",
+    "hit": true,
+    "lead_days": 252,
+    "judged_stage": "筹备"
+   },
+   {
+    "company": "BYD",
+    "country": "Thailand",
+    "milestone": "Thailand (Rayong) plant inaugurated / production start",
+    "T": "2024-07-04",
+    "hit": true,
+    "lead_days": 665,
+    "judged_stage": "筹备"
+   },
+   {
+    "company": "GAC Aion",
+    "country": "Thailand",
+    "milestone": "First overseas plant (Rayong) opened, Aion V rolled off line",
+    "T": "2024-07-17",
+    "hit": true,
+    "lead_days": 230,
+    "judged_stage": "筹备"
+   },
+   {
+    "company": "Changan Automobile",
+    "country": "Thailand",
+    "milestone": "Rayong NEV plant commenced production, first DEEPAL S05 rolled off line",
+    "T": "2025-05-16",
+    "hit": true,
+    "lead_days": 631,
+    "judged_stage": "筹备"
+   },
+   {
+    "company": "EVE Energy",
+    "country": "Malaysia",
+    "milestone": "Malaysia (Kulim) plant first battery unit rolled off line, production start",
+    "T": "2025-02-16",
+    "hit": true,
+    "lead_days": 850,
+    "judged_stage": "筹备"
+   },
+   {
+    "company": "CATL (via CBL)",
+    "country": "Indonesia",
+    "milestone": "Indonesia battery integration project / Karawang cell plant groundbreaking",
+    "T": "2025-06-29",
+    "hit": true,
+    "lead_days": 1171,
+    "judged_stage": "筹备"
+   },
+   {
+    "company": "BYD",
+    "country": "Indonesia",
+    "milestone": "Indonesia passenger-car market entry launch; government announced $1.3bn / 150,000-unit plant investment plan same day",
+    "T": "2024-01-18",
+    "hit": true,
+    "lead_days": null,
+    "judged_stage": "意向"
+   },
+   {
+    "company": "XPeng",
+    "country": "United Arab Emirates",
+    "milestone": "Official UAE launch with Ali & Sons / GSM (event in Dubai)",
+    "T": "2024-10-19",
+    "hit": true,
+    "lead_days": 240,
+    "judged_stage": "筹备"
+   },
+   {
+    "company": "NIO",
+    "country": "United Arab Emirates",
+    "milestone": "NIO MENA joint venture with CYVN Holdings announced; UAE chosen as initial market",
+    "T": "2024-10-04",
+    "hit": false,
+    "lead_days": null,
+    "judged_stage": "无有效信号（仅资本意向）"
+   },
+   {
+    "company": "JinkoSolar",
+    "country": "Saudi Arabia",
+    "milestone": "Shareholders agreement to form Saudi JV (RELC 40% / Jinko Middle East 40% / VI 20%) for 10GW cell+module plant, ~$1bn",
+    "T": "2024-07-16",
+    "hit": false,
+    "lead_days": null,
+    "judged_stage": "意向（供货轨）；制造轨无有效信号"
+   }
+  ],
+  "warning": "样本为已知里程碑的回顾性选取（幸存者偏差）：未包含宣布后取消/长期无下文的项目作为负样本，故命中率是‘已知成功/推进案例的事前可识别率’，不是平台对全部信号的精确率。v2须加入负样本与信号全集分母。"
+ },
+ "ofac": {
+  "screen_date": "2026-12-28",
+  "pool_size": 70,
+  "exact_hits": [],
+  "candidates": [
+   {
+    "company": "锦浪科技",
+    "variant": "Solis",
+    "sdn_name": "SOLIS AVILES, Angello de Jesus",
+    "match_type": "substring"
+   },
+   {
+    "company": "龙蟠科技",
+    "variant": "Lopal",
+    "sdn_name": "OPAL",
+    "match_type": "fuzzy_ratio"
+   },
+   {
+    "company": "格林美",
+    "variant": "GEM Co",
+    "sdn_name": "BEIRUT GEM SAL",
+    "match_type": "acronym_token"
+   },
+   {
+    "company": "雄韬股份",
+    "variant": "Shenzhen Center Power",
+    "sdn_name": "SHENZHEN",
+    "match_type": "substring"
+   },
+   {
+    "company": "科达利",
+    "variant": "Shenzhen Kedali",
+    "sdn_name": "SHENZHEN",
+    "match_type": "substring"
+   },
+   {
+    "company": "奇瑞汽车",
+    "variant": "Chery",
+    "sdn_name": "CHERY STAR CO., LIMITED",
+    "match_type": "substring"
+   }
+  ],
+  "sdn_entries": 19635
+ }
+}

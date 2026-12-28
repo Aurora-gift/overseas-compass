@@ -1,0 +1,856 @@
+{
+ "meta": {
+  "generated": "2026-12-28",
+  "model": "L2逻辑回归(scikit-learn 1.10.0, BSD-3) + StandardScaler, class_weight=balanced",
+  "panel": "主面板=活跃企业×季度（已有先行信号，2020Q1–2025Q4）；全量1680行作对照",
+  "label": "未来12个月出现实质出海推进事件",
+  "censoring": "2026年季度标签未到期剔除",
+  "leakage": "特征仅用季度起始日之前的信号"
+ },
+ "full_panel": {
+  "n": 1680,
+  "pos": 228,
+  "pos_rate": 0.1357,
+  "test": {
+   "n": 560,
+   "pos": 143,
+   "pos_rate": 0.2554,
+   "threshold": 0.22,
+   "tp": 20,
+   "fp": 75,
+   "fn": 123,
+   "tn": 342,
+   "precision": 0.211,
+   "recall": 0.14,
+   "pr_auc": 0.26,
+   "roc_auc": 0.474,
+   "precision_at_10": 0.3,
+   "brier": 0.2222,
+   "calibration": [
+    {
+     "bin": "0.0-0.2",
+     "n": 449,
+     "pred_mean": 0.084,
+     "obs_rate": 0.269
+    },
+    {
+     "bin": "0.2-0.4",
+     "n": 72,
+     "pred_mean": 0.266,
+     "obs_rate": 0.139
+    },
+    {
+     "bin": "0.4-0.6",
+     "n": 39,
+     "pred_mean": 0.478,
+     "obs_rate": 0.308
+    }
+   ]
+  },
+  "rule_test_pr_auc": 0.224,
+  "note": "含无先行信号季度：信号采集以事件为中心，无信号多为未采集而非真沉默，故指标弱于活跃面板，如实并列报告"
+ },
+ "panel_n": 418,
+ "panel_pos": 65,
+ "panel_pos_rate": 0.1555,
+ "features": [
+  "n_sig_12m",
+  "n_announce_12m",
+  "n_news_12m",
+  "n_weak_12m",
+  "n_types_12m",
+  "amount_disclosed_12m",
+  "months_since_last",
+  "n_subst_cum",
+  "n_countries_cum",
+  "max_stage_prior",
+  "is_mideast",
+  "seg_锂电",
+  "seg_整车零部件"
+ ],
+ "coefficients": [
+  {
+   "feature": "n_subst_cum",
+   "coef": -0.665,
+   "odds_ratio": 0.515
+  },
+  {
+   "feature": "max_stage_prior",
+   "coef": -0.444,
+   "odds_ratio": 0.642
+  },
+  {
+   "feature": "seg_锂电",
+   "coef": -0.338,
+   "odds_ratio": 0.713
+  },
+  {
+   "feature": "n_countries_cum",
+   "coef": -0.334,
+   "odds_ratio": 0.716
+  },
+  {
+   "feature": "n_weak_12m",
+   "coef": -0.304,
+   "odds_ratio": 0.738
+  },
+  {
+   "feature": "is_mideast",
+   "coef": -0.233,
+   "odds_ratio": 0.792
+  },
+  {
+   "feature": "amount_disclosed_12m",
+   "coef": -0.22,
+   "odds_ratio": 0.803
+  },
+  {
+   "feature": "seg_整车零部件",
+   "coef": -0.216,
+   "odds_ratio": 0.806
+  },
+  {
+   "feature": "months_since_last",
+   "coef": -0.183,
+   "odds_ratio": 0.832
+  },
+  {
+   "feature": "n_news_12m",
+   "coef": 0.096,
+   "odds_ratio": 1.1
+  },
+  {
+   "feature": "n_types_12m",
+   "coef": 0.073,
+   "odds_ratio": 1.076
+  },
+  {
+   "feature": "n_announce_12m",
+   "coef": -0.069,
+   "odds_ratio": 0.933
+  },
+  {
+   "feature": "n_sig_12m",
+   "coef": 0.037,
+   "odds_ratio": 1.038
+  }
+ ],
+ "time_split": {
+  "train": {
+   "n": 127,
+   "pos": 20,
+   "pos_rate": 0.1575,
+   "threshold": 0.22,
+   "tp": 12,
+   "fp": 12,
+   "fn": 8,
+   "tn": 95,
+   "precision": 0.5,
+   "recall": 0.6,
+   "pr_auc": 0.559,
+   "roc_auc": 0.858,
+   "precision_at_10": 0.7,
+   "brier": 0.1075,
+   "calibration": [
+    {
+     "bin": "0.0-0.2",
+     "n": 87,
+     "pred_mean": 0.112,
+     "obs_rate": 0.046
+    },
+    {
+     "bin": "0.2-0.4",
+     "n": 36,
+     "pred_mean": 0.234,
+     "obs_rate": 0.361
+    },
+    {
+     "bin": "0.4-0.6",
+     "n": 4,
+     "pred_mean": 0.457,
+     "obs_rate": 0.75
+    }
+   ]
+  },
+  "test": {
+   "n": 291,
+   "pos": 45,
+   "pos_rate": 0.1546,
+   "threshold": 0.22,
+   "tp": 31,
+   "fp": 72,
+   "fn": 14,
+   "tn": 174,
+   "precision": 0.301,
+   "recall": 0.689,
+   "pr_auc": 0.416,
+   "roc_auc": 0.776,
+   "precision_at_10": 0.6,
+   "brier": 0.1172,
+   "calibration": [
+    {
+     "bin": "0.0-0.2",
+     "n": 176,
+     "pred_mean": 0.107,
+     "obs_rate": 0.074
+    },
+    {
+     "bin": "0.2-0.4",
+     "n": 72,
+     "pred_mean": 0.277,
+     "obs_rate": 0.194
+    },
+    {
+     "bin": "0.4-0.6",
+     "n": 24,
+     "pred_mean": 0.499,
+     "obs_rate": 0.292
+    },
+    {
+     "bin": "0.6-0.8",
+     "n": 19,
+     "pred_mean": 0.635,
+     "obs_rate": 0.579
+    }
+   ]
+  },
+  "rule_test_pr_auc": 0.155,
+  "rule_test_roc_auc": 0.503,
+  "rule_test_precision_at_10": 0.0
+ },
+ "group_cv": {
+  "n": 418,
+  "pos": 65,
+  "pos_rate": 0.1555,
+  "threshold": 0.22,
+  "tp": 29,
+  "fp": 59,
+  "fn": 36,
+  "tn": 294,
+  "precision": 0.33,
+  "recall": 0.446,
+  "pr_auc": 0.291,
+  "roc_auc": 0.725,
+  "precision_at_10": 0.2,
+  "brier": 0.1233,
+  "calibration": [
+   {
+    "bin": "0.0-0.2",
+    "n": 320,
+    "pred_mean": 0.104,
+    "obs_rate": 0.109
+   },
+   {
+    "bin": "0.2-0.4",
+    "n": 69,
+    "pred_mean": 0.281,
+    "obs_rate": 0.319
+   },
+   {
+    "bin": "0.4-0.6",
+    "n": 25,
+    "pred_mean": 0.492,
+    "obs_rate": 0.28
+   },
+   {
+    "bin": "0.6-0.8",
+    "n": 4,
+    "pred_mean": 0.611,
+    "obs_rate": 0.25
+   }
+  ],
+  "rule_pr_auc": 0.153,
+  "rule_precision_at_10": 0.0
+ },
+ "current_scores": [
+  {
+   "name": "三花智控",
+   "code": "002050",
+   "model_prob": 0.445,
+   "rule_now": 17,
+   "intention_index": 57
+  },
+  {
+   "name": "金风科技",
+   "code": "002202",
+   "model_prob": 0.435,
+   "rule_now": 44,
+   "intention_index": 57
+  },
+  {
+   "name": "派能科技",
+   "code": "688063",
+   "model_prob": 0.394,
+   "rule_now": 49,
+   "intention_index": 51
+  },
+  {
+   "name": "天齐锂业",
+   "code": "002466",
+   "model_prob": 0.378,
+   "rule_now": 10,
+   "intention_index": 43
+  },
+  {
+   "name": "中国能建",
+   "code": "601868",
+   "model_prob": 0.326,
+   "rule_now": 27,
+   "intention_index": 77
+  },
+  {
+   "name": "上能电气",
+   "code": "300827",
+   "model_prob": 0.311,
+   "rule_now": 53,
+   "intention_index": 57
+  },
+  {
+   "name": "横店东磁",
+   "code": "002056",
+   "model_prob": 0.301,
+   "rule_now": 48,
+   "intention_index": 57
+  },
+  {
+   "name": "通威股份",
+   "code": "600438",
+   "model_prob": 0.287,
+   "rule_now": 24,
+   "intention_index": 48
+  },
+  {
+   "name": "瑞浦兰钧",
+   "code": "00666.HK",
+   "model_prob": 0.283,
+   "rule_now": 41,
+   "intention_index": 52
+  },
+  {
+   "name": "特变电工",
+   "code": "600089",
+   "model_prob": 0.249,
+   "rule_now": 41,
+   "intention_index": 52
+  },
+  {
+   "name": "拓普集团",
+   "code": "601689",
+   "model_prob": 0.223,
+   "rule_now": 20,
+   "intention_index": 63
+  },
+  {
+   "name": "格林美",
+   "code": "002340",
+   "model_prob": 0.203,
+   "rule_now": 59,
+   "intention_index": 72
+  },
+  {
+   "name": "德赛西威",
+   "code": "002920",
+   "model_prob": 0.193,
+   "rule_now": 44,
+   "intention_index": 57
+  },
+  {
+   "name": "钧达股份",
+   "code": "002865",
+   "model_prob": 0.189,
+   "rule_now": 47,
+   "intention_index": 71
+  },
+  {
+   "name": "TCL中环",
+   "code": "002129",
+   "model_prob": 0.187,
+   "rule_now": 17,
+   "intention_index": 72
+  },
+  {
+   "name": "明阳智能",
+   "code": "601615",
+   "model_prob": 0.184,
+   "rule_now": 52,
+   "intention_index": 57
+  },
+  {
+   "name": "锦浪科技",
+   "code": "300763",
+   "model_prob": 0.163,
+   "rule_now": 24,
+   "intention_index": 85
+  },
+  {
+   "name": "爱柯迪",
+   "code": "600933",
+   "model_prob": 0.156,
+   "rule_now": 50,
+   "intention_index": 67
+  },
+  {
+   "name": "思源电气",
+   "code": "002028",
+   "model_prob": 0.139,
+   "rule_now": 50,
+   "intention_index": 70
+  },
+  {
+   "name": "华阳集团",
+   "code": "002906",
+   "model_prob": 0.139,
+   "rule_now": 61,
+   "intention_index": 71
+  },
+  {
+   "name": "小鹏汽车",
+   "code": "09868.HK",
+   "model_prob": 0.134,
+   "rule_now": 27,
+   "intention_index": 57
+  },
+  {
+   "name": "上汽集团",
+   "code": "600104",
+   "model_prob": 0.13,
+   "rule_now": 53,
+   "intention_index": 62
+  },
+  {
+   "name": "盛屯矿业",
+   "code": "600711",
+   "model_prob": 0.112,
+   "rule_now": 27,
+   "intention_index": 75
+  },
+  {
+   "name": "晶科能源",
+   "code": "688223",
+   "model_prob": 0.109,
+   "rule_now": 24,
+   "intention_index": 72
+  },
+  {
+   "name": "星源材质",
+   "code": "300568",
+   "model_prob": 0.103,
+   "rule_now": 27,
+   "intention_index": 76
+  },
+  {
+   "name": "瑞可达",
+   "code": "688800",
+   "model_prob": 0.103,
+   "rule_now": 67,
+   "intention_index": 63
+  },
+  {
+   "name": "阿特斯",
+   "code": "688472",
+   "model_prob": 0.092,
+   "rule_now": 59,
+   "intention_index": 61
+  },
+  {
+   "name": "银轮股份",
+   "code": "002126",
+   "model_prob": 0.085,
+   "rule_now": 20,
+   "intention_index": 63
+  },
+  {
+   "name": "赛力斯",
+   "code": "601127",
+   "model_prob": 0.08,
+   "rule_now": 48,
+   "intention_index": 57
+  },
+  {
+   "name": "福莱特",
+   "code": "601865",
+   "model_prob": 0.078,
+   "rule_now": 78,
+   "intention_index": 72
+  },
+  {
+   "name": "华友钴业",
+   "code": "603799",
+   "model_prob": 0.068,
+   "rule_now": 53,
+   "intention_index": 61
+  },
+  {
+   "name": "嵘泰股份",
+   "code": "605133",
+   "model_prob": 0.068,
+   "rule_now": 17,
+   "intention_index": 71
+  },
+  {
+   "name": "科达利",
+   "code": "002850",
+   "model_prob": 0.067,
+   "rule_now": 20,
+   "intention_index": 64
+  },
+  {
+   "name": "天能股份",
+   "code": "688819",
+   "model_prob": 0.066,
+   "rule_now": 53,
+   "intention_index": 61
+  },
+  {
+   "name": "理想汽车",
+   "code": "02015.HK",
+   "model_prob": 0.066,
+   "rule_now": 62,
+   "intention_index": 57
+  },
+  {
+   "name": "均胜电子",
+   "code": "600699",
+   "model_prob": 0.064,
+   "rule_now": 29,
+   "intention_index": 61
+  },
+  {
+   "name": "璞泰来",
+   "code": "603659",
+   "model_prob": 0.063,
+   "rule_now": 51,
+   "intention_index": 52
+  },
+  {
+   "name": "东方日升",
+   "code": "300118",
+   "model_prob": 0.061,
+   "rule_now": 49,
+   "intention_index": 90
+  },
+  {
+   "name": "珠海冠宇",
+   "code": "688772",
+   "model_prob": 0.06,
+   "rule_now": 20,
+   "intention_index": 52
+  },
+  {
+   "name": "阳光电源",
+   "code": "300274",
+   "model_prob": 0.056,
+   "rule_now": 54,
+   "intention_index": 86
+  },
+  {
+   "name": "新泉股份",
+   "code": "603179",
+   "model_prob": 0.055,
+   "rule_now": 51,
+   "intention_index": 72
+  },
+  {
+   "name": "龙蟠科技",
+   "code": "603906",
+   "model_prob": 0.051,
+   "rule_now": 79,
+   "intention_index": 72
+  },
+  {
+   "name": "宇通客车",
+   "code": "600066",
+   "model_prob": 0.05,
+   "rule_now": 32,
+   "intention_index": 57
+  },
+  {
+   "name": "零跑汽车",
+   "code": "09863.HK",
+   "model_prob": 0.05,
+   "rule_now": 44,
+   "intention_index": 57
+  },
+  {
+   "name": "蔚来",
+   "code": "09866.HK",
+   "model_prob": 0.05,
+   "rule_now": 48,
+   "intention_index": 57
+  },
+  {
+   "name": "中科电气",
+   "code": "300035",
+   "model_prob": 0.048,
+   "rule_now": 41,
+   "intention_index": 71
+  },
+  {
+   "name": "吉利汽车",
+   "code": "0175.HK",
+   "model_prob": 0.047,
+   "rule_now": 27,
+   "intention_index": 57
+  },
+  {
+   "name": "长安汽车",
+   "code": "000625",
+   "model_prob": 0.045,
+   "rule_now": 27,
+   "intention_index": 59
+  },
+  {
+   "name": "广汽集团",
+   "code": "601238",
+   "model_prob": 0.044,
+   "rule_now": 53,
+   "intention_index": 62
+  },
+  {
+   "name": "中天科技",
+   "code": "600522",
+   "model_prob": 0.044,
+   "rule_now": 27,
+   "intention_index": 63
+  },
+  {
+   "name": "天合光能",
+   "code": "688599",
+   "model_prob": 0.037,
+   "rule_now": 31,
+   "intention_index": 80
+  },
+  {
+   "name": "贝特瑞",
+   "code": "920185",
+   "model_prob": 0.034,
+   "rule_now": 53,
+   "intention_index": 62
+  },
+  {
+   "name": "恩捷股份",
+   "code": "002812",
+   "model_prob": 0.031,
+   "rule_now": 71,
+   "intention_index": 63
+  },
+  {
+   "name": "信义光能",
+   "code": "00968.HK",
+   "model_prob": 0.03,
+   "rule_now": 29,
+   "intention_index": 57
+  },
+  {
+   "name": "隆基绿能",
+   "code": "601012",
+   "model_prob": 0.027,
+   "rule_now": 33,
+   "intention_index": 62
+  },
+  {
+   "name": "亿纬锂能",
+   "code": "300014",
+   "model_prob": 0.027,
+   "rule_now": 69,
+   "intention_index": 100
+  },
+  {
+   "name": "中伟股份",
+   "code": "300919",
+   "model_prob": 0.027,
+   "rule_now": 24,
+   "intention_index": 68
+  },
+  {
+   "name": "宁德时代",
+   "code": "300750",
+   "model_prob": 0.023,
+   "rule_now": 53,
+   "intention_index": 81
+  },
+  {
+   "name": "欣旺达",
+   "code": "300207",
+   "model_prob": 0.022,
+   "rule_now": 55,
+   "intention_index": 80
+  },
+  {
+   "name": "晶澳科技",
+   "code": "002459",
+   "model_prob": 0.021,
+   "rule_now": 21,
+   "intention_index": 80
+  },
+  {
+   "name": "福斯特",
+   "code": "603806",
+   "model_prob": 0.021,
+   "rule_now": 31,
+   "intention_index": 72
+  },
+  {
+   "name": "雄韬股份",
+   "code": "002733",
+   "model_prob": 0.021,
+   "rule_now": 53,
+   "intention_index": 79
+  },
+  {
+   "name": "长城汽车",
+   "code": "601633",
+   "model_prob": 0.019,
+   "rule_now": 29,
+   "intention_index": 63
+  },
+  {
+   "name": "江淮汽车",
+   "code": "600418",
+   "model_prob": 0.019,
+   "rule_now": 28,
+   "intention_index": 56
+  },
+  {
+   "name": "中信博",
+   "code": "688408",
+   "model_prob": 0.012,
+   "rule_now": 57,
+   "intention_index": 61
+  },
+  {
+   "name": "鹏辉能源",
+   "code": "300438",
+   "model_prob": 0.01,
+   "rule_now": 31,
+   "intention_index": 76
+  },
+  {
+   "name": "豪鹏科技",
+   "code": "001283",
+   "model_prob": 0.01,
+   "rule_now": 79,
+   "intention_index": 72
+  },
+  {
+   "name": "奇瑞汽车",
+   "code": "09973.HK",
+   "model_prob": 0.008,
+   "rule_now": 57,
+   "intention_index": 61
+  },
+  {
+   "name": "国轩高科",
+   "code": "002074",
+   "model_prob": 0.004,
+   "rule_now": 33,
+   "intention_index": 62
+  },
+  {
+   "name": "比亚迪",
+   "code": "002594",
+   "model_prob": 0.003,
+   "rule_now": 100,
+   "intention_index": 99
+  }
+ ],
+ "spearman_model_vs_intention": -0.329,
+ "test_top_hits": [
+  {
+   "company": "天合光能",
+   "quarter": "2025Q1",
+   "prob": 0.701,
+   "next_event": "2025-06-19 投产 印尼合资工厂全面投产"
+  },
+  {
+   "company": "天合光能",
+   "quarter": "2025Q2",
+   "prob": 0.692,
+   "next_event": "2025-06-19 投产 印尼合资工厂全面投产"
+  },
+  {
+   "company": "思源电气",
+   "quarter": "2025Q2",
+   "prob": 0.642,
+   "next_event": "2026-01-16 合资建厂 投资者记录确认沙特合资建厂"
+  },
+  {
+   "company": "晶科能源",
+   "quarter": "2024Q1",
+   "prob": 0.638,
+   "next_event": "2024-07-17 对外投资 沙特合资建设10GW高效电池及组件项目"
+  },
+  {
+   "company": "思源电气",
+   "quarter": "2025Q3",
+   "prob": 0.633,
+   "next_event": "2026-01-16 合资建厂 投资者记录确认沙特合资建厂"
+  }
+ ],
+ "test_false_positives": [
+  {
+   "company": "通威股份",
+   "quarter": "2024Q4",
+   "prob": 0.645
+  },
+  {
+   "company": "阳光电源",
+   "quarter": "2024Q4",
+   "prob": 0.637
+  },
+  {
+   "company": "上能电气",
+   "quarter": "2024Q2",
+   "prob": 0.636
+  },
+  {
+   "company": "通威股份",
+   "quarter": "2025Q1",
+   "prob": 0.635
+  },
+  {
+   "company": "上能电气",
+   "quarter": "2024Q3",
+   "prob": 0.626
+  }
+ ],
+ "test_false_negatives": [
+  {
+   "company": "吉利汽车",
+   "quarter": "2024Q4",
+   "prob": 0.113,
+   "next_event": "2025-09-04 工厂投产 宝腾马来西亚电动汽车工厂启动生产"
+  },
+  {
+   "company": "吉利汽车",
+   "quarter": "2025Q1",
+   "prob": 0.113,
+   "next_event": "2025-09-04 工厂投产 宝腾马来西亚电动汽车工厂启动生产"
+  },
+  {
+   "company": "吉利汽车",
+   "quarter": "2025Q2",
+   "prob": 0.113,
+   "next_event": "2025-09-04 工厂投产 宝腾马来西亚电动汽车工厂启动生产"
+  },
+  {
+   "company": "吉利汽车",
+   "quarter": "2025Q3",
+   "prob": 0.113,
+   "next_event": "2025-09-04 工厂投产 宝腾马来西亚电动汽车工厂启动生产"
+  },
+  {
+   "company": "长城汽车",
+   "quarter": "2024Q1",
+   "prob": 0.121,
+   "next_event": "2024-01-12 本地量产 欧拉好猫在泰国罗勇工厂本地生产量产车下线"
+  }
+ ],
+ "limitations": [
+  "企业池按已有出海动作事后选取，存在选择偏差，正样本率高于全市场",
+  "信号为人工核验样本而非全量披露，标签有漏检噪声，负样本中可能含未采集到的推进事件",
+  "招聘信号日期集中于2026年，面板期（≤2025Q4）内该特征近乎全零，系数不可靠，待前瞻归档后重估",
+  "同一企业相邻季度标签窗口重叠，样本非独立；已用按企业分组交叉验证与时间切分双报",
+  "70家/150条信号量级下为试点模型，指标置信区间宽，不作授信或投资依据"
+ ]
+}
