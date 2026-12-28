@@ -1,0 +1,23 @@
+# runtime state / caches / logs (never commit)
+monitor/state.json
+monitor/cache/
+monitor/*.log
+monitor-archive/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# secrets (defense in depth)
+.env
+*.env
+*credentials*
+*secret*
+*.pem
+*.key
