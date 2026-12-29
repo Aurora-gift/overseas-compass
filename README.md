@@ -1,5 +1,7 @@
 # 出海罗盘 · Overseas Compass
 
+🚀 **在线演示（点开就能玩）**：https://aurora-gift.github.io/overseas-compass/prototype/
+
 **公开信号驱动的中资企业出海信息平台** —— 从公告、招聘与新闻信号中发现企业出海计划，为银行客户经理提供可审计的出海阶段判断、跨境金融需求预测与风险预警。
 
 > **English summary**: Overseas Compass is a public-signal platform that tracks Chinese new-energy companies expanding into Southeast Asia and the Middle East. It turns announcements, official hiring pages and news into auditable evidence chains, an explainable "expansion intention index", a validated logistic-regression model (PR-AUC 0.416, Precision@10 60% on a time-split test), and near-real-time monitoring (GDELT news, FX moves, OFAC list changes). The prototype runs fully offline in the browser. Feedback via Issues is very welcome — see the question list below.
